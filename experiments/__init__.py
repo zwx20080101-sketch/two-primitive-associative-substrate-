@@ -47,6 +47,8 @@ from . import (
     exp42_composition_symbol,
     exp43_trajectory_suppression,
     exp48_nested_composition,
+    exp80_pre,
+    exp80_pre_v2,
 )
 
 ALL = {
@@ -96,4 +98,6 @@ ALL = {
     "exp42_composition_symbol": exp42_composition_symbol,
     "exp43_trajectory_suppression": exp43_trajectory_suppression,
     "exp48_nested_composition": exp48_nested_composition,
+    "exp80_pre": exp80_pre,
+    "exp80_pre_v2": exp80_pre_v2,
 }

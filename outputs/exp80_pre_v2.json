@@ -1,0 +1,490 @@
+{
+  "id": "exp80_pre_v2",
+  "title": "E80-PRE-v2: A1 方向位的 8 格矩阵 + P1a + P4",
+  "passed": true,
+  "checks": [
+    {
+      "name": "v2-C01 M1: max × absent × undirected",
+      "ok": true,
+      "detail": "预期 (False, False, False, True) / 实测 (False, False, False, True)；detail={'t1_states_equal': True, 't2_v_single': 0.9, 't2_v_dual': 0.9, 't3_v_dog': None, 't3_v_cat': None, 't3_reason': 'marker not in vocabulary (Role=无) — B05 negative control', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C02 M1: max × present × undirected",
+      "ok": true,
+      "detail": "预期 (False, False, False, True) / 实测 (False, False, False, True)；detail={'t1_states_equal': True, 't2_v_single': 0.9, 't2_v_dual': 0.9, 't3_v_dog': 0.9, 't3_v_cat': 0.9, 't3_reason': 'single marker seed', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C03 M1: max × absent × directed",
+      "ok": true,
+      "detail": "预期 (True, False, False, True) / 实测 (True, False, False, True)；detail={'t1_states_equal': False, 't2_v_single': 0.9, 't2_v_dual': 0.9, 't3_v_dog': None, 't3_v_cat': None, 't3_reason': 'marker not in vocabulary (Role=无) — B05 negative control', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C04 M1: max × present × directed",
+      "ok": true,
+      "detail": "预期 (True, False, False, True) / 实测 (True, False, False, True)；detail={'t1_states_equal': False, 't2_v_single': 0.9, 't2_v_dual': 0.9, 't3_v_dog': 0.81, 't3_v_cat': 0.81, 't3_reason': 'single marker seed', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C05 M1: soft × absent × undirected",
+      "ok": true,
+      "detail": "预期 (False, True, False, True) / 实测 (False, True, False, True)；detail={'t1_states_equal': True, 't2_v_single': 0.9, 't2_v_dual': 1.0, 't3_v_dog': None, 't3_v_cat': None, 't3_reason': 'marker not in vocabulary (Role=无) — B05 negative control', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C06 M1: soft × present × undirected",
+      "ok": true,
+      "detail": "预期 (False, True, False, True) / 实测 (False, True, False, True)；detail={'t1_states_equal': True, 't2_v_single': 0.9, 't2_v_dual': 1.0, 't3_v_dog': 1.0, 't3_v_cat': 1.0, 't3_reason': 'single marker seed', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C07 M1: soft × absent × directed",
+      "ok": true,
+      "detail": "预期 (True, True, False, True) / 实测 (True, True, False, True)；detail={'t1_states_equal': False, 't2_v_single': 0.9, 't2_v_dual': 1.0, 't3_v_dog': None, 't3_v_cat': None, 't3_reason': 'marker not in vocabulary (Role=无) — B05 negative control', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C08 M1: soft × present × directed",
+      "ok": true,
+      "detail": "预期 (True, True, False, True) / 实测 (True, True, False, True)；detail={'t1_states_equal': False, 't2_v_single': 0.9, 't2_v_dual': 1.0, 't3_v_dog': 1.0, 't3_v_cat': 1.0, 't3_reason': 'single marker seed', 't4_direct_count': 100}"
+    },
+    {
+      "name": "v2-C09 M2: Role 两取值四位逐项相等（仅单标记操作范围）",
+      "ok": true,
+      "detail": "4 对（agg × direction）逐项相等 = True"
+    },
+    {
+      "name": "v2-C10 M3: Direction 只翻转 T1；T4 两端均 True",
+      "ok": true,
+      "detail": "max/absent: True；max/present: True；soft/absent: True；soft/present: True"
+    },
+    {
+      "name": "v2-C11 M4: Aggregation 翻转 T2（Max F → Soft T）",
+      "ok": true,
+      "detail": "absent/undirected: True；absent/directed: True；present/undirected: True；present/directed: True"
+    },
+    {
+      "name": "v2-C12 【已知性质复现】P1a-1 链顺序 == 真实顺序",
+      "ok": true,
+      "detail": "['x0', 'x1', 'x2', 'x3', 'x4', 'x5']"
+    },
+    {
+      "name": "v2-C13 【已知性质复现】P1a-2 叉的一致顺序数 == 2",
+      "ok": true,
+      "detail": "wave={'a': 0, 'b': 1, 'c': 1, 'd': 2}；orders=[['a', 'b', 'c', 'd'], ['a', 'c', 'b', 'd']]"
+    },
+    {
+      "name": "v2-C14 【已知性质复现】P1a-3 wave 正/反相同（方向盲）",
+      "ok": true,
+      "detail": "正向={'x0': 0, 'x1': 1, 'x2': 2, 'x3': 3, 'x4': 4, 'x5': 5}；反向={'x0': 0, 'x1': 1, 'x2': 2, 'x3': 3, 'x4': 4, 'x5': 5}"
+    },
+    {
+      "name": "v2-C15 P1a-4a 无向振幅正/反相同",
+      "ok": true,
+      "detail": "无向边集对排列不变"
+    },
+    {
+      "name": "v2-C16 P1a-4b L1 振幅正/反不同",
+      "ok": true,
+      "detail": "正向 x1/x2=[0.9, 0.81]；反向 x1/x2=[0.9, 0.008019802]"
+    },
+    {
+      "name": "v2-C17 【已知性质复现】P1a-5 末态重建 wave 错配 == 0",
+      "ok": true,
+      "detail": "错配=0；轨迹事件=5"
+    },
+    {
+      "name": "v2-C18 【已知性质复现】P4-1 L0 不标关系（E1/E2 的 a–b 计数相同）",
+      "ok": true,
+      "detail": "E1=100、E2=100"
+    },
+    {
+      "name": "v2-C19 【已知性质复现】P4-2 L1 中介结构 100/100/0",
+      "ok": true,
+      "detail": "100/100/0；a 激活到 b=0.81"
+    },
+    {
+      "name": "v2-C20 【已知性质复现】P4-3 L0 同状态 / L1 不同计数",
+      "ok": true,
+      "detail": "L0 同状态=True；L1 同计数=False"
+    },
+    {
+      "name": "v2-C21 【已知性质复现】P4-4 L2 有序三元组 100/0",
+      "ok": true,
+      "detail": "100/0"
+    },
+    {
+      "name": "v2-C22 【已知性质复现】P4-5 填词：L0 100 / L2 0",
+      "ok": true,
+      "detail": "L0 a–b=100；L2 a,R,b=0（a,x,R=100）"
+    },
+    {
+      "name": "v2-C23 R0: 八文件哈希前后一致且等于登记值",
+      "ok": true,
+      "detail": "before==after=True；synapse_net.py=cf99a07a0e60fd4d；synapse_net_v2.py=ee6df589eb2f6983；synapse_net_v3.py=085be73a06f0694c；order_layer.py=419d54745a9eb795；context_layer.py=bd029d7bbdc345be；chunk_layer.py=46f5857be0fc7c7e；compose_layer.py=81e350497e9e9960；experiments/exp34_working_memory.py=e821f0df7ca165c3"
+    }
+  ],
+  "data": {
+    "params": {
+      "REPS": 100,
+      "HOP": 0.9,
+      "CAP": 1.0,
+      "FLOOR": 1.0,
+      "TOL": 1e-09
+    },
+    "cells": {
+      "max|absent|undirected": {
+        "t1_order": false,
+        "t2_multipath": false,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": true,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 0.9,
+          "t3_v_dog": null,
+          "t3_v_cat": null,
+          "t3_reason": "marker not in vocabulary (Role=无) — B05 negative control",
+          "t4_direct_count": 100
+        }
+      },
+      "max|absent|directed": {
+        "t1_order": true,
+        "t2_multipath": false,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": false,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 0.9,
+          "t3_v_dog": null,
+          "t3_v_cat": null,
+          "t3_reason": "marker not in vocabulary (Role=无) — B05 negative control",
+          "t4_direct_count": 100
+        }
+      },
+      "max|present|undirected": {
+        "t1_order": false,
+        "t2_multipath": false,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": true,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 0.9,
+          "t3_v_dog": 0.9,
+          "t3_v_cat": 0.9,
+          "t3_reason": "single marker seed",
+          "t4_direct_count": 100
+        }
+      },
+      "max|present|directed": {
+        "t1_order": true,
+        "t2_multipath": false,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": false,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 0.9,
+          "t3_v_dog": 0.81,
+          "t3_v_cat": 0.81,
+          "t3_reason": "single marker seed",
+          "t4_direct_count": 100
+        }
+      },
+      "soft|absent|undirected": {
+        "t1_order": false,
+        "t2_multipath": true,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": true,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 1.0,
+          "t3_v_dog": null,
+          "t3_v_cat": null,
+          "t3_reason": "marker not in vocabulary (Role=无) — B05 negative control",
+          "t4_direct_count": 100
+        }
+      },
+      "soft|absent|directed": {
+        "t1_order": true,
+        "t2_multipath": true,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": false,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 1.0,
+          "t3_v_dog": null,
+          "t3_v_cat": null,
+          "t3_reason": "marker not in vocabulary (Role=无) — B05 negative control",
+          "t4_direct_count": 100
+        }
+      },
+      "soft|present|undirected": {
+        "t1_order": false,
+        "t2_multipath": true,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": true,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 1.0,
+          "t3_v_dog": 1.0,
+          "t3_v_cat": 1.0,
+          "t3_reason": "single marker seed",
+          "t4_direct_count": 100
+        }
+      },
+      "soft|present|directed": {
+        "t1_order": true,
+        "t2_multipath": true,
+        "t3_role_single_marker": false,
+        "t4_direct_bind": true,
+        "detail": {
+          "t1_states_equal": false,
+          "t2_v_single": 0.9,
+          "t2_v_dual": 1.0,
+          "t3_v_dog": 1.0,
+          "t3_v_cat": 1.0,
+          "t3_reason": "single marker seed",
+          "t4_direct_count": 100
+        }
+      }
+    },
+    "p1a": {
+      "chain": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "p1a1_order_from_wave": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "p1a1_matches_true": true,
+      "p1a2_fork_wave": {
+        "a": 0,
+        "b": 1,
+        "c": 1,
+        "d": 2
+      },
+      "p1a2_consistent_orders": [
+        [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "a",
+          "c",
+          "b",
+          "d"
+        ]
+      ],
+      "p1a2_consistent_order_count": 2,
+      "p1a3_wave_vector_forward": {
+        "x0": 0,
+        "x1": 1,
+        "x2": 2,
+        "x3": 3,
+        "x4": 4,
+        "x5": 5
+      },
+      "p1a3_wave_vector_reversed": {
+        "x0": 0,
+        "x1": 1,
+        "x2": 2,
+        "x3": 3,
+        "x4": 4,
+        "x5": 5
+      },
+      "p1a3_wave_cannot_tell_direction": true,
+      "p1a4_undirected_amplitudes_same": true,
+      "p1a4_directed_amplitudes_same": false,
+      "p1a4_directed_forward_x1_x2": [
+        0.9,
+        0.81
+      ],
+      "p1a4_directed_reversed_x1_x2": [
+        0.9,
+        0.008019802
+      ],
+      "p1a5_rank_vs_wave_mismatches": 0,
+      "trajectory_events": 5,
+      "storage": "P1a undirected = L0; P1a directed = L1 (not A1)"
+    },
+    "p4": {
+      "p4_1_l0_ab_count_e1": 100,
+      "p4_1_l0_ab_count_e2": 100,
+      "p4_2_l1_a_to_R": 100,
+      "p4_2_l1_R_to_b": 100,
+      "p4_2_l1_a_to_b": 0,
+      "p4_2_l1_activate_ab": 0.81,
+      "p4_3_l0_reversal_same_state": true,
+      "p4_3_l1_reversal_same_counts": false,
+      "p4_4_l2_aRb": 100,
+      "p4_4_l2_bRa": 0,
+      "p4_5_l0_ab_with_filler": 100,
+      "p4_5_l2_aRb_with_filler": 0,
+      "p4_5_l2_axR": 100,
+      "storage": "P4 L0 = SynapseNet; L1 = OrderLayer; L2 = ContextLayer"
+    },
+    "storage_map": {
+      "matrix_undirected": "SynapseNet (L0)",
+      "matrix_directed": "DirectedL0 (A1, 实验文件内)",
+      "p1a_undirected": "SynapseNet (L0)",
+      "p1a_directed": "OrderLayer (L1)",
+      "p4": "L0 / L1 / L2"
+    },
+    "known_replication_checks": [
+      "C12",
+      "C13",
+      "C14",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22"
+    ],
+    "four_layer_report": {
+      "capability": {
+        "matrix": {
+          "max|absent|undirected": {
+            "t1_order": false,
+            "t2_multipath": false,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "max|absent|directed": {
+            "t1_order": true,
+            "t2_multipath": false,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "max|present|undirected": {
+            "t1_order": false,
+            "t2_multipath": false,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "max|present|directed": {
+            "t1_order": true,
+            "t2_multipath": false,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "soft|absent|undirected": {
+            "t1_order": false,
+            "t2_multipath": true,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "soft|absent|directed": {
+            "t1_order": true,
+            "t2_multipath": true,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "soft|present|undirected": {
+            "t1_order": false,
+            "t2_multipath": true,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          },
+          "soft|present|directed": {
+            "t1_order": true,
+            "t2_multipath": true,
+            "t3_role_single_marker": false,
+            "t4_direct_bind": true
+          }
+        },
+        "p1a": {
+          "p1a1_matches_true": true,
+          "p1a2_consistent_order_count": 2,
+          "p1a3_wave_cannot_tell_direction": true,
+          "p1a4_undirected_amplitudes_same": true,
+          "p1a4_directed_amplitudes_same": false,
+          "p1a5_rank_vs_wave_mismatches": 0
+        },
+        "p4": {
+          "p4_1_l0_ab_count_e1": 100,
+          "p4_1_l0_ab_count_e2": 100,
+          "p4_2_l1_a_to_R": 100,
+          "p4_2_l1_R_to_b": 100,
+          "p4_2_l1_a_to_b": 0,
+          "p4_3_l0_reversal_same_state": true,
+          "p4_3_l1_reversal_same_counts": false,
+          "p4_4_l2_aRb": 100,
+          "p4_4_l2_bRa": 0,
+          "p4_5_l0_ab_with_filler": 100,
+          "p4_5_l2_aRb_with_filler": 0
+        }
+      },
+      "representation": {
+        "L0": "无序对计数；事件内任意排列 → 同一状态",
+        "A1": "事件内所有 i<j 有序对计数 + floor=1.0 的反向弱可达（不是反向边存在）",
+        "L1": "相邻有向对计数；事件顺序有意义；非相邻对不记录",
+        "L2": "相邻有序三元组 (a,b)->c；要求 a,b,c 相邻",
+        "role_markers": "普通节点；单标记查询不产生消歧能力"
+      },
+      "attribution": {
+        "order": "T1 由 Direction 轴（无向 → A1 的方向位）翻转；T4 在 A1 下不再区分",
+        "multipath": "T2 由 Aggregation 轴（Max → Soft）翻转",
+        "role": "仅单标记测试；双槽位未测，E80 核心假设未决",
+        "triple": "显式中介节点 + 方向（L1 路径）或 L2 有序三元组；不是边标签"
+      },
+      "minimality": {
+        "order": "在 L0 的同一事件窗口上加 1 个方向位（A1），不换层",
+        "multipath": "0 个额外存储（只换读取规则）",
+        "role": "未验证（双槽位未测）",
+        "triple": "1 个中介节点 + 方向，或 L2 的三元组键"
+      },
+      "boundaries": {
+        "t4": "A1 下 8 格全 True，失去区分能力；不占 E80 结论",
+        "t3_order_dependence": "T3=False 依赖预注册的字典序升序遍历（B03 型）；换序可能打破 dog==cat，那是遍历顺序造成的，不是单标记语义",
+        "soft_cap": "cap=1.0 是 E28 人为上限；未封顶原始和 1.71（E28 T5）",
+        "adj_private": "Soft 无向读取端只读依赖 L0 的 _adj（E28 同源既有耦合）",
+        "role_scope": "T3 只测单标记；subject/object 双槽位未实现、未预注册"
+      }
+    },
+    "readonly": {
+      "hashes_before": {
+        "synapse_net.py": "cf99a07a0e60fd4d",
+        "synapse_net_v2.py": "ee6df589eb2f6983",
+        "synapse_net_v3.py": "085be73a06f0694c",
+        "order_layer.py": "419d54745a9eb795",
+        "context_layer.py": "bd029d7bbdc345be",
+        "chunk_layer.py": "46f5857be0fc7c7e",
+        "compose_layer.py": "81e350497e9e9960",
+        "experiments/exp34_working_memory.py": "e821f0df7ca165c3"
+      },
+      "hashes_after": {
+        "synapse_net.py": "cf99a07a0e60fd4d",
+        "synapse_net_v2.py": "ee6df589eb2f6983",
+        "synapse_net_v3.py": "085be73a06f0694c",
+        "order_layer.py": "419d54745a9eb795",
+        "context_layer.py": "bd029d7bbdc345be",
+        "chunk_layer.py": "46f5857be0fc7c7e",
+        "compose_layer.py": "81e350497e9e9960",
+        "experiments/exp34_working_memory.py": "e821f0df7ca165c3"
+      },
+      "expected": {
+        "synapse_net.py": "cf99a07a0e60fd4d",
+        "synapse_net_v2.py": "ee6df589eb2f6983",
+        "synapse_net_v3.py": "085be73a06f0694c",
+        "order_layer.py": "419d54745a9eb795",
+        "context_layer.py": "bd029d7bbdc345be",
+        "chunk_layer.py": "46f5857be0fc7c7e",
+        "compose_layer.py": "81e350497e9e9960",
+        "experiments/exp34_working_memory.py": "e821f0df7ca165c3"
+      }
+    }
+  }
+}
