@@ -1,0 +1,35 @@
+{
+  "source": "sandbox/results/gate2_run.json",
+  "range": [1, 900],
+  "grouping": {
+    "S1": [1, 200],
+    "S2": [201, 600],
+    "S3": [601, 900]
+  },
+  "result": {
+    "S1": {
+      "ticks": 200,
+      "counts": {"1": 0, "2": 0, "3-12": 200, ">12": 0},
+      "ratios": {"1": 0.0, "2": 0.0, "3-12": 1.0, ">12": 0.0},
+      "lt3_ratio": 0.0
+    },
+    "S2": {
+      "ticks": 400,
+      "counts": {"1": 0, "2": 0, "3-12": 400, ">12": 0},
+      "ratios": {"1": 0.0, "2": 0.0, "3-12": 1.0, ">12": 0.0},
+      "lt3_ratio": 0.0
+    },
+    "S3": {
+      "ticks": 300,
+      "counts": {"1": 0, "2": 0, "3-12": 300, ">12": 0},
+      "ratios": {"1": 0.0, "2": 0.0, "3-12": 1.0, ">12": 0.0},
+      "lt3_ratio": 0.0
+    }
+  },
+  "decision": {
+    "initial_min_event": 3,
+    "any_stage_lt3_over_30_percent": false,
+    "final_min_event": 3,
+    "changed": false
+  }
+}
