@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "S1": {
+      "ticks": 200,
+      "cond_overlap": 0.368333,
+      "global_overlap": 0.0775,
+      "diff": 0.290833,
+      "conditional": true
+    },
+    "S2": {
+      "ticks": 400,
+      "cond_overlap": 0.5375,
+      "global_overlap": 0.19375,
+      "diff": 0.34375,
+      "conditional": true
+    },
+    "S3": {
+      "ticks": 400,
+      "cond_overlap": 0.199167,
+      "global_overlap": 0.091667,
+      "diff": 0.1075,
+      "conditional": true
+    }
+  },
+  "curve_100tick": {
+    "1": {
+      "ticks": [
+        1,
+        100
+      ],
+      "cond_overlap": 0.42,
+      "global_overlap": 0.123333,
+      "diff": 0.296667
+    },
+    "2": {
+      "ticks": [
+        101,
+        200
+      ],
+      "cond_overlap": 0.316667,
+      "global_overlap": 0.031667,
+      "diff": 0.285
+    },
+    "3": {
+      "ticks": [
+        201,
+        300
+      ],
+      "cond_overlap": 0.476667,
+      "global_overlap": 0.13,
+      "diff": 0.346667
+    },
+    "4": {
+      "ticks": [
+        301,
+        400
+      ],
+      "cond_overlap": 0.466667,
+      "global_overlap": 0.23,
+      "diff": 0.236667
+    },
+    "5": {
+      "ticks": [
+        401,
+        500
+      ],
+      "cond_overlap": 0.516667,
+      "global_overlap": 0.141667,
+      "diff": 0.375
+    },
+    "6": {
+      "ticks": [
+        501,
+        600
+      ],
+      "cond_overlap": 0.69,
+      "global_overlap": 0.273333,
+      "diff": 0.416667
+    },
+    "7": {
+      "ticks": [
+        601,
+        700
+      ],
+      "cond_overlap": 0.12,
+      "global_overlap": 0.0,
+      "diff": 0.12
+    },
+    "8": {
+      "ticks": [
+        701,
+        800
+      ],
+      "cond_overlap": 0.22,
+      "global_overlap": 0.096667,
+      "diff": 0.123333
+    },
+    "9": {
+      "ticks": [
+        801,
+        900
+      ],
+      "cond_overlap": 0.233333,
+      "global_overlap": 0.105,
+      "diff": 0.128333
+    },
+    "10": {
+      "ticks": [
+        901,
+        1000
+      ],
+      "cond_overlap": 0.223333,
+      "global_overlap": 0.165,
+      "diff": 0.058333
+    }
+  }
+}
