@@ -1,0 +1,1079 @@
+{
+  "stage": "S6",
+  "world_ticks": 400,
+  "edge_threshold": 1.0,
+  "control_definitions": {
+    "A_weight2_raw_retina": "raw Retina edges to Hippocampus; fixed rate_t=0.5, weight_scale=2.0; output gate off",
+    "B_weight1_spine_topk": "Spine top-K to Hippocampus; fixed rate_t=0.5, weight_scale=1.0; output gate off"
+  },
+  "controls": {
+    "A_weight2_raw_retina": {
+      "operator": "predictive",
+      "completed": true,
+      "error": null,
+      "config": {
+        "chemical_operators": false,
+        "spine_chemical": true,
+        "hippocampus_input_source": "retina",
+        "hippocampus_rate_threshold": false,
+        "output_gating": false,
+        "fixed_glia_parameters": {
+          "rate_t": 0.5,
+          "weight_scale": 2.0
+        }
+      },
+      "bus": {
+        "events": 2444,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 406,
+          "Glia": 438,
+          "Hippocampus": 406,
+          "Retina": 400,
+          "Workspace": 1200
+        },
+        "topic_counts": {
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 32,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "ROUTINE": 15,
+          "SURPRISED": 295,
+          "FUSED": 90
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.0375,
+          "SURPRISED": 0.7375,
+          "FUSED": 0.225
+        },
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 295,
+        "valid_surprise_rate": 0.7375,
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.882083,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "stale_prediction_count": 0,
+        "no_retrieval_count": 0,
+        "modulation_request_count": 32,
+        "modulation_suppressed_count": 263,
+        "modulation_request_ticks": [
+          609,
+          619,
+          629,
+          641,
+          651,
+          661,
+          671,
+          681,
+          691,
+          702,
+          712,
+          732,
+          742,
+          762,
+          772,
+          792,
+          802,
+          822,
+          832,
+          852,
+          860,
+          871,
+          881,
+          891,
+          902,
+          912,
+          932,
+          942,
+          952,
+          969,
+          979,
+          999
+        ],
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "spine": {
+        "rate_t_distribution": {
+          "n": 400,
+          "mean": 0.5,
+          "p50": 0.5,
+          "p90": 0.5,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "weight_scale_distribution": {
+          "n": 400,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p90": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        },
+        "all_ticks": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 4.995,
+            "p50": 5.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 24.42,
+            "p50": 24.0,
+            "p90": 38.0,
+            "p99": 39.0,
+            "max": 39.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 11043,
+          "top_k_total": 1998,
+          "filtered_total": 0,
+          "weak_survivor_total": 9768
+        },
+        "rate_below_0_45": {
+          "tick_count": 0,
+          "pre_gate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "post_gate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "top_k_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "pre_gate_total": 0,
+          "post_gate_total": 0,
+          "top_k_total": 0,
+          "filtered_total": 0,
+          "weak_survivor_total": 0
+        },
+        "rate_at_least_0_45": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 4.995,
+            "p50": 5.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 24.42,
+            "p50": 24.0,
+            "p90": 38.0,
+            "p99": 39.0,
+            "max": 39.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 11043,
+          "top_k_total": 1998,
+          "filtered_total": 0,
+          "weak_survivor_total": 9768
+        },
+        "last_10_ticks": []
+      },
+      "memory_current_bytes": 2459583,
+      "memory_peak_bytes": 2512567,
+      "memory_peak_mib": 2.396171
+    },
+    "B_weight1_spine_topk": {
+      "operator": "predictive",
+      "completed": true,
+      "error": null,
+      "config": {
+        "chemical_operators": false,
+        "spine_chemical": true,
+        "hippocampus_input_source": "spine_topk",
+        "hippocampus_rate_threshold": false,
+        "output_gating": false,
+        "fixed_glia_parameters": {
+          "rate_t": 0.5,
+          "weight_scale": 1.0
+        }
+      },
+      "bus": {
+        "events": 2414,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 406,
+          "Glia": 408,
+          "Hippocampus": 406,
+          "Retina": 400,
+          "Workspace": 1200
+        },
+        "topic_counts": {
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 2,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {}
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "ROUTINE": 392,
+          "SURPRISED": 8
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.98,
+          "SURPRISED": 0.02
+        },
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 8,
+        "valid_surprise_rate": 0.02,
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.356,
+          "p50": 0.4,
+          "p90": 0.4,
+          "p99": 0.8,
+          "max": 0.8
+        },
+        "stale_prediction_count": 0,
+        "no_retrieval_count": 0,
+        "modulation_request_count": 2,
+        "modulation_suppressed_count": 6,
+        "modulation_request_ticks": [
+          650,
+          743
+        ],
+        "warnings": {}
+      },
+      "spine": {
+        "rate_t_distribution": {
+          "n": 400,
+          "mean": 0.5,
+          "p50": 0.5,
+          "p90": 0.5,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "weight_scale_distribution": {
+          "n": 400,
+          "mean": 1.0,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "all_ticks": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 4.995,
+            "p50": 5.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 24.6225,
+            "p50": 24.0,
+            "p90": 38.0,
+            "p99": 40.0,
+            "max": 40.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 11043,
+          "top_k_total": 1998,
+          "filtered_total": 0,
+          "weak_survivor_total": 9849
+        },
+        "rate_below_0_45": {
+          "tick_count": 0,
+          "pre_gate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "post_gate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "top_k_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 0,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "pre_gate_total": 0,
+          "post_gate_total": 0,
+          "top_k_total": 0,
+          "filtered_total": 0,
+          "weak_survivor_total": 0
+        },
+        "rate_at_least_0_45": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 4.995,
+            "p50": 5.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 24.6225,
+            "p50": 24.0,
+            "p90": 38.0,
+            "p99": 40.0,
+            "max": 40.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 11043,
+          "top_k_total": 1998,
+          "filtered_total": 0,
+          "weak_survivor_total": 9849
+        },
+        "last_10_ticks": []
+      },
+      "memory_current_bytes": 2455811,
+      "memory_peak_bytes": 2494019,
+      "memory_peak_mib": 2.378482
+    }
+  },
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "completed": true,
+      "error": null,
+      "config": {
+        "chemical_operators": true,
+        "spine_chemical": true,
+        "hippocampus_input_source": "spine_topk",
+        "hippocampus_rate_threshold": true,
+        "output_gating": true,
+        "fixed_glia_parameters": null
+      },
+      "bus": {
+        "events": 2450,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 425,
+          "Glia": 425,
+          "Hippocampus": 406,
+          "Retina": 400,
+          "Workspace": 1219
+        },
+        "topic_counts": {
+          "glia.modulation": 19,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 19,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 4
+        }
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "ROUTINE": 203,
+          "SURPRISED": 157,
+          "FUSED": 40
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.5075,
+          "SURPRISED": 0.3925,
+          "FUSED": 0.1
+        },
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 157,
+        "valid_surprise_rate": 0.3925,
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.513375,
+          "p50": 0.5,
+          "p90": 0.666667,
+          "p99": 0.75,
+          "max": 1.0
+        },
+        "stale_prediction_count": 0,
+        "no_retrieval_count": 0,
+        "modulation_request_count": 19,
+        "modulation_suppressed_count": 138,
+        "modulation_request_ticks": [
+          609,
+          619,
+          629,
+          650,
+          660,
+          681,
+          691,
+          703,
+          715,
+          727,
+          739,
+          749,
+          759,
+          773,
+          783,
+          803,
+          813,
+          833,
+          843
+        ],
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 4
+        }
+      },
+      "spine": {
+        "rate_t_distribution": {
+          "n": 400,
+          "mean": 0.40725,
+          "p50": 0.4,
+          "p90": 0.4,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "weight_scale_distribution": {
+          "n": 400,
+          "mean": 1.9275,
+          "p50": 2.0,
+          "p90": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        },
+        "all_ticks": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 3.725,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 7.0,
+            "max": 7.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 3.6125,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 23.8825,
+            "p50": 24.0,
+            "p90": 36.0,
+            "p99": 37.0,
+            "max": 38.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 0.5575,
+            "p50": 0.0,
+            "p90": 1.0,
+            "p99": 3.0,
+            "max": 3.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 1490,
+          "top_k_total": 1445,
+          "filtered_total": 9553,
+          "weak_survivor_total": 223
+        },
+        "rate_below_0_45": {
+          "tick_count": 371,
+          "pre_gate_count_distribution": {
+            "n": 371,
+            "mean": 28.943396,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 371,
+            "mean": 3.778976,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 7.0,
+            "max": 7.0
+          },
+          "top_k_count_distribution": {
+            "n": 371,
+            "mean": 3.657682,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 371,
+            "mean": 25.16442,
+            "p50": 24.0,
+            "p90": 36.0,
+            "p99": 37.0,
+            "max": 38.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 371,
+            "mean": 0.601078,
+            "p50": 0.0,
+            "p90": 1.0,
+            "p99": 3.0,
+            "max": 3.0
+          },
+          "pre_gate_total": 10738,
+          "post_gate_total": 1402,
+          "top_k_total": 1357,
+          "filtered_total": 9336,
+          "weak_survivor_total": 223
+        },
+        "rate_at_least_0_45": {
+          "tick_count": 29,
+          "pre_gate_count_distribution": {
+            "n": 29,
+            "mean": 10.517241,
+            "p50": 12.0,
+            "p90": 13.0,
+            "p99": 13.0,
+            "max": 13.0
+          },
+          "post_gate_count_distribution": {
+            "n": 29,
+            "mean": 3.034483,
+            "p50": 3.0,
+            "p90": 3.0,
+            "p99": 4.0,
+            "max": 4.0
+          },
+          "top_k_count_distribution": {
+            "n": 29,
+            "mean": 3.034483,
+            "p50": 3.0,
+            "p90": 3.0,
+            "p99": 4.0,
+            "max": 4.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 29,
+            "mean": 7.482759,
+            "p50": 9.0,
+            "p90": 10.0,
+            "p99": 10.0,
+            "max": 10.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 29,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "pre_gate_total": 305,
+          "post_gate_total": 88,
+          "top_k_total": 88,
+          "filtered_total": 217,
+          "weak_survivor_total": 0
+        },
+        "last_10_ticks": []
+      },
+      "memory_current_bytes": 2447358,
+      "memory_peak_bytes": 2495206,
+      "memory_peak_mib": 2.379614
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "completed": true,
+      "error": null,
+      "config": {
+        "chemical_operators": true,
+        "spine_chemical": true,
+        "hippocampus_input_source": "spine_topk",
+        "hippocampus_rate_threshold": true,
+        "output_gating": true,
+        "fixed_glia_parameters": null
+      },
+      "bus": {
+        "events": 2438,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 419,
+          "Glia": 419,
+          "Hippocampus": 406,
+          "Retina": 400,
+          "Workspace": 1213
+        },
+        "topic_counts": {
+          "glia.modulation": 13,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 13,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {
+          "STALE_PREDICTION": 40
+        }
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "SURPRISED": 40,
+          "ROUTINE": 360
+        },
+        "situation_histogram": {
+          "SURPRISED": 0.1,
+          "ROUTINE": 0.9
+        },
+        "valid_prediction_count": 320,
+        "valid_surprise_count": 0,
+        "valid_surprise_rate": 0.0,
+        "valid_surprise_value_distribution": {
+          "n": 320,
+          "mean": 0.0075,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p99": 0.25,
+          "max": 0.25
+        },
+        "stale_prediction_count": 40,
+        "no_retrieval_count": 40,
+        "modulation_request_count": 13,
+        "modulation_suppressed_count": 27,
+        "modulation_request_ticks": [
+          609,
+          621,
+          680,
+          701,
+          743,
+          753,
+          820,
+          851,
+          860,
+          872,
+          891,
+          903,
+          984
+        ],
+        "warnings": {
+          "STALE_PREDICTION": 40
+        }
+      },
+      "spine": {
+        "rate_t_distribution": {
+          "n": 400,
+          "mean": 0.409178,
+          "p50": 0.4,
+          "p90": 0.433302,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "weight_scale_distribution": {
+          "n": 400,
+          "mean": 1.916447,
+          "p50": 2.0,
+          "p90": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        },
+        "all_ticks": {
+          "tick_count": 400,
+          "pre_gate_count_distribution": {
+            "n": 400,
+            "mean": 27.6075,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 400,
+            "mean": 3.725,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 7.0,
+            "max": 7.0
+          },
+          "top_k_count_distribution": {
+            "n": 400,
+            "mean": 3.6125,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 400,
+            "mean": 23.8825,
+            "p50": 24.0,
+            "p90": 36.0,
+            "p99": 37.0,
+            "max": 38.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 400,
+            "mean": 0.5575,
+            "p50": 0.0,
+            "p90": 1.0,
+            "p99": 3.0,
+            "max": 3.0
+          },
+          "pre_gate_total": 11043,
+          "post_gate_total": 1490,
+          "top_k_total": 1445,
+          "filtered_total": 9553,
+          "weak_survivor_total": 223
+        },
+        "rate_below_0_45": {
+          "tick_count": 371,
+          "pre_gate_count_distribution": {
+            "n": 371,
+            "mean": 28.943396,
+            "p50": 27.0,
+            "p90": 41.0,
+            "p99": 43.0,
+            "max": 43.0
+          },
+          "post_gate_count_distribution": {
+            "n": 371,
+            "mean": 3.778976,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 7.0,
+            "max": 7.0
+          },
+          "top_k_count_distribution": {
+            "n": 371,
+            "mean": 3.657682,
+            "p50": 3.0,
+            "p90": 5.0,
+            "p99": 5.0,
+            "max": 5.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 371,
+            "mean": 25.16442,
+            "p50": 24.0,
+            "p90": 36.0,
+            "p99": 37.0,
+            "max": 38.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 371,
+            "mean": 0.601078,
+            "p50": 0.0,
+            "p90": 1.0,
+            "p99": 3.0,
+            "max": 3.0
+          },
+          "pre_gate_total": 10738,
+          "post_gate_total": 1402,
+          "top_k_total": 1357,
+          "filtered_total": 9336,
+          "weak_survivor_total": 223
+        },
+        "rate_at_least_0_45": {
+          "tick_count": 29,
+          "pre_gate_count_distribution": {
+            "n": 29,
+            "mean": 10.517241,
+            "p50": 12.0,
+            "p90": 13.0,
+            "p99": 13.0,
+            "max": 13.0
+          },
+          "post_gate_count_distribution": {
+            "n": 29,
+            "mean": 3.034483,
+            "p50": 3.0,
+            "p90": 3.0,
+            "p99": 4.0,
+            "max": 4.0
+          },
+          "top_k_count_distribution": {
+            "n": 29,
+            "mean": 3.034483,
+            "p50": 3.0,
+            "p90": 3.0,
+            "p99": 4.0,
+            "max": 4.0
+          },
+          "filtered_by_rate_count_distribution": {
+            "n": 29,
+            "mean": 7.482759,
+            "p50": 9.0,
+            "p90": 10.0,
+            "p99": 10.0,
+            "max": 10.0
+          },
+          "weak_survivor_count_distribution": {
+            "n": 29,
+            "mean": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "pre_gate_total": 305,
+          "post_gate_total": 88,
+          "top_k_total": 88,
+          "filtered_total": 217,
+          "weak_survivor_total": 0
+        },
+        "last_10_ticks": []
+      },
+      "memory_current_bytes": 2441760,
+      "memory_peak_bytes": 2489448,
+      "memory_peak_mib": 2.374123
+    }
+  },
+  "comparison": {
+    "s4_A_situation": {
+      "ROUTINE": 0.0375,
+      "SURPRISED": 0.7375,
+      "FUSED": 0.225
+    },
+    "s5_A_situation": {
+      "ROUTINE": 0.98,
+      "SURPRISED": 0.02
+    },
+    "s6_A_situation": {
+      "ROUTINE": 0.5075,
+      "SURPRISED": 0.3925,
+      "FUSED": 0.1
+    },
+    "s4_B1_situation": {
+      "SURPRISED": 0.1,
+      "ROUTINE": 0.9
+    },
+    "s5_B1_situation": {
+      "SURPRISED": 0.11,
+      "ROUTINE": 0.89
+    },
+    "s6_B1_situation": {
+      "SURPRISED": 0.1,
+      "ROUTINE": 0.9
+    }
+  }
+}

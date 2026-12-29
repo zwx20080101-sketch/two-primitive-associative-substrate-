@@ -1,0 +1,1100 @@
+{
+  "stage": "S4",
+  "world_ticks": 400,
+  "edge_threshold": 1.0,
+  "workspace_delta": {
+    "rate_t": -0.1,
+    "weight_scale": 1.2
+  },
+  "refractory_seconds": 1.0,
+  "duration_seconds": 5.0,
+  "decay_tau_seconds": 2.0,
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "bus": {
+        "events": 2882,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Hippocampus": 406,
+          "Glia": 438,
+          "Workspace": 1638,
+          "Retina": 400,
+          "Spine": 406
+        },
+        "topic_counts": {
+          "glia.modulation": 438,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 32,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 583,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 219.12,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "ROUTINE": 15,
+          "SURPRISED": 295,
+          "FUSED": 90
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.0375,
+          "SURPRISED": 0.7375,
+          "FUSED": 0.225
+        },
+        "broadcast_count": 295,
+        "broadcast_focus_entropy": 4.653062,
+        "dt_distribution": {
+          "n": 400,
+          "mean": 0.05005,
+          "p50": 0.05,
+          "p90": 0.05,
+          "p99": 0.05,
+          "max": 0.07
+        },
+        "dt_within_0_2_rate": 1.0,
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 295,
+        "valid_surprise_rate": 0.7375,
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.882083,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "stale_prediction_count": 0,
+        "stale_high_surprise_count": 0,
+        "no_retrieval_count": 0,
+        "modulation_request_count": 32,
+        "modulation_suppressed_count": 263,
+        "min_modulation_interval": 1.0,
+        "last_modulation_time": 40.320000000000306,
+        "refractory_seconds": 1.0,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "glia": {
+        "history_event_count": 438,
+        "min_rate_t": 0.4,
+        "max_weight_scale": 2.0,
+        "bound_violations": 0,
+        "curve_every_10_ticks": [
+          {
+            "tick": 601,
+            "source_tick": 601,
+            "timestamp": 0.12000000000000001,
+            "rate_t": 0.5,
+            "weight_scale": 1.0,
+            "workspace_bias": {
+              "rate_t": 0.0,
+              "weight_scale": 0.0
+            }
+          },
+          {
+            "tick": 611,
+            "source_tick": 611,
+            "timestamp": 0.6200000000000001,
+            "rate_t": 0.5,
+            "weight_scale": 1.0,
+            "workspace_bias": {
+              "rate_t": 0.0,
+              "weight_scale": 0.0
+            }
+          },
+          {
+            "tick": 621,
+            "source_tick": 621,
+            "timestamp": 1.1200000000000006,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 631,
+            "source_tick": 631,
+            "timestamp": 1.620000000000001,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 641,
+            "source_tick": 641,
+            "timestamp": 2.120000000000001,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 651,
+            "source_tick": 651,
+            "timestamp": 2.6199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 661,
+            "source_tick": 661,
+            "timestamp": 3.1199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 671,
+            "source_tick": 671,
+            "timestamp": 3.6199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 681,
+            "source_tick": 681,
+            "timestamp": 4.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 691,
+            "source_tick": 691,
+            "timestamp": 4.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 701,
+            "source_tick": 701,
+            "timestamp": 5.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 711,
+            "source_tick": 711,
+            "timestamp": 5.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 721,
+            "source_tick": 721,
+            "timestamp": 6.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 731,
+            "source_tick": 731,
+            "timestamp": 6.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 741,
+            "source_tick": 741,
+            "timestamp": 7.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 751,
+            "source_tick": 751,
+            "timestamp": 7.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 761,
+            "source_tick": 761,
+            "timestamp": 8.120000000000001,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 771,
+            "source_tick": 771,
+            "timestamp": 8.620000000000008,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 781,
+            "source_tick": 781,
+            "timestamp": 9.120000000000015,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 791,
+            "source_tick": 791,
+            "timestamp": 9.620000000000022,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 801,
+            "source_tick": 801,
+            "timestamp": 10.12000000000003,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 811,
+            "source_tick": 811,
+            "timestamp": 10.620000000000037,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 821,
+            "source_tick": 821,
+            "timestamp": 11.120000000000044,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 831,
+            "source_tick": 831,
+            "timestamp": 11.62000000000005,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 841,
+            "source_tick": 841,
+            "timestamp": 12.120000000000058,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 851,
+            "source_tick": 851,
+            "timestamp": 12.620000000000065,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 861,
+            "source_tick": 861,
+            "timestamp": 13.220000000000073,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 871,
+            "source_tick": 871,
+            "timestamp": 13.72000000000008,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 881,
+            "source_tick": 881,
+            "timestamp": 14.220000000000088,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 891,
+            "source_tick": 891,
+            "timestamp": 14.720000000000095,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 901,
+            "source_tick": 901,
+            "timestamp": 15.220000000000102,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 911,
+            "source_tick": 911,
+            "timestamp": 15.720000000000109,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 921,
+            "source_tick": 921,
+            "timestamp": 16.220000000000116,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 931,
+            "source_tick": 931,
+            "timestamp": 16.720000000000123,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 941,
+            "source_tick": 941,
+            "timestamp": 17.22000000000013,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 951,
+            "source_tick": 951,
+            "timestamp": 17.720000000000137,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 961,
+            "source_tick": 961,
+            "timestamp": 18.220000000000145,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 971,
+            "source_tick": 971,
+            "timestamp": 18.72000000000015,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 981,
+            "source_tick": 981,
+            "timestamp": 19.22000000000016,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 991,
+            "source_tick": 991,
+            "timestamp": 19.720000000000166,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          }
+        ]
+      },
+      "memory_current_bytes": 2114887,
+      "memory_peak_bytes": 2430259,
+      "memory_peak_mib": 2.317676
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "bus": {
+        "events": 2844,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Hippocampus": 406,
+          "Glia": 419,
+          "Workspace": 1619,
+          "Retina": 400,
+          "Spine": 406
+        },
+        "topic_counts": {
+          "glia.modulation": 419,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 13,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 573,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 209.62,
+        "warnings": {
+          "STALE_PREDICTION": 34
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "SURPRISED": 40,
+          "ROUTINE": 360
+        },
+        "situation_histogram": {
+          "SURPRISED": 0.1,
+          "ROUTINE": 0.9
+        },
+        "broadcast_count": 40,
+        "broadcast_focus_entropy": 1.95678,
+        "dt_distribution": {
+          "n": 360,
+          "mean": 0.365278,
+          "p50": 0.2,
+          "p90": 0.2,
+          "p99": 4.25,
+          "max": 6.25
+        },
+        "dt_within_0_2_rate": 0.905556,
+        "valid_prediction_count": 326,
+        "valid_surprise_count": 0,
+        "valid_surprise_rate": 0.0,
+        "valid_surprise_value_distribution": {
+          "n": 326,
+          "mean": 0.001022,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "max": 0.333333
+        },
+        "stale_prediction_count": 34,
+        "stale_high_surprise_count": 0,
+        "no_retrieval_count": 40,
+        "modulation_request_count": 13,
+        "modulation_suppressed_count": 27,
+        "min_modulation_interval": 1.0,
+        "last_modulation_time": 38.72000000000028,
+        "refractory_seconds": 1.0,
+        "warnings": {
+          "STALE_PREDICTION": 34
+        }
+      },
+      "glia": {
+        "history_event_count": 419,
+        "min_rate_t": 0.4,
+        "max_weight_scale": 2.0,
+        "bound_violations": 0,
+        "curve_every_10_ticks": [
+          {
+            "tick": 601,
+            "source_tick": 601,
+            "timestamp": 0.12000000000000001,
+            "rate_t": 0.5,
+            "weight_scale": 1.0,
+            "workspace_bias": {
+              "rate_t": 0.0,
+              "weight_scale": 0.0
+            }
+          },
+          {
+            "tick": 611,
+            "source_tick": 611,
+            "timestamp": 0.6200000000000001,
+            "rate_t": 0.5,
+            "weight_scale": 1.0,
+            "workspace_bias": {
+              "rate_t": 0.0,
+              "weight_scale": 0.0
+            }
+          },
+          {
+            "tick": 621,
+            "source_tick": 621,
+            "timestamp": 1.1200000000000006,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 631,
+            "source_tick": 631,
+            "timestamp": 1.620000000000001,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 641,
+            "source_tick": 641,
+            "timestamp": 2.120000000000001,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 651,
+            "source_tick": 651,
+            "timestamp": 2.6199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 661,
+            "source_tick": 661,
+            "timestamp": 3.1199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 671,
+            "source_tick": 671,
+            "timestamp": 3.6199999999999997,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 681,
+            "source_tick": 681,
+            "timestamp": 4.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 691,
+            "source_tick": 691,
+            "timestamp": 4.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 701,
+            "source_tick": 701,
+            "timestamp": 5.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 711,
+            "source_tick": 711,
+            "timestamp": 5.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 721,
+            "source_tick": 721,
+            "timestamp": 6.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 731,
+            "source_tick": 731,
+            "timestamp": 6.619999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 741,
+            "source_tick": 741,
+            "timestamp": 7.119999999999999,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 751,
+            "source_tick": 751,
+            "timestamp": 7.619999999999999,
+            "rate_t": 0.45595683454939995,
+            "weight_scale": 1.5285179854072004,
+            "workspace_bias": {
+              "rate_t": -0.04404316545060005,
+              "weight_scale": 0.5285179854072004
+            }
+          },
+          {
+            "tick": 761,
+            "source_tick": 680,
+            "timestamp": 8.139999999999988,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 771,
+            "source_tick": 771,
+            "timestamp": 8.620000000000008,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 781,
+            "source_tick": 781,
+            "timestamp": 9.120000000000015,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 791,
+            "source_tick": 791,
+            "timestamp": 9.620000000000022,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 801,
+            "source_tick": 801,
+            "timestamp": 10.12000000000003,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 811,
+            "source_tick": 811,
+            "timestamp": 10.620000000000037,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 821,
+            "source_tick": 821,
+            "timestamp": 11.120000000000044,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 831,
+            "source_tick": 831,
+            "timestamp": 11.62000000000005,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 841,
+            "source_tick": 841,
+            "timestamp": 12.120000000000058,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 851,
+            "source_tick": 851,
+            "timestamp": 12.620000000000065,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 861,
+            "source_tick": 861,
+            "timestamp": 13.220000000000073,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 871,
+            "source_tick": 871,
+            "timestamp": 13.72000000000008,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 881,
+            "source_tick": 881,
+            "timestamp": 14.220000000000088,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 891,
+            "source_tick": 891,
+            "timestamp": 14.720000000000095,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 901,
+            "source_tick": 901,
+            "timestamp": 15.220000000000102,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 911,
+            "source_tick": 911,
+            "timestamp": 15.720000000000109,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 921,
+            "source_tick": 921,
+            "timestamp": 16.220000000000116,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 931,
+            "source_tick": 931,
+            "timestamp": 16.720000000000123,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 941,
+            "source_tick": 941,
+            "timestamp": 17.22000000000013,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 951,
+            "source_tick": 951,
+            "timestamp": 17.720000000000137,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 961,
+            "source_tick": 961,
+            "timestamp": 18.220000000000145,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 971,
+            "source_tick": 971,
+            "timestamp": 18.72000000000015,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 981,
+            "source_tick": 981,
+            "timestamp": 19.22000000000016,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          },
+          {
+            "tick": 991,
+            "source_tick": 991,
+            "timestamp": 19.720000000000166,
+            "rate_t": 0.4,
+            "weight_scale": 2.0,
+            "workspace_bias": {
+              "rate_t": -0.1,
+              "weight_scale": 1.2
+            }
+          }
+        ]
+      },
+      "memory_current_bytes": 2087281,
+      "memory_peak_bytes": 2388997,
+      "memory_peak_mib": 2.278325
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "stage": "S5",
+  "world_ticks": 400,
+  "edge_threshold": 1.0,
+  "mapping": {
+    "spine": "base_activation * weight_scale (no upper clamp)",
+    "hippocampus": "similarity_threshold = 0.5 - (0.5-rate_t) * 0.5",
+    "base_retrieval_threshold": 0.5
+  },
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "completed": true,
+      "error": null,
+      "bus": {
+        "events": 2416,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 408,
+          "Hippocampus": 406,
+          "Workspace": 1202,
+          "Glia": 408,
+          "Retina": 400
+        },
+        "topic_counts": {
+          "glia.modulation": 2,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 2,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {}
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "ROUTINE": 392,
+          "SURPRISED": 8
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.98,
+          "SURPRISED": 0.02
+        },
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 8,
+        "valid_surprise_rate": 0.02,
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.356,
+          "p50": 0.4,
+          "p90": 0.4,
+          "p99": 0.8,
+          "max": 0.8
+        },
+        "stale_prediction_count": 0,
+        "no_retrieval_count": 0,
+        "modulation_request_count": 2,
+        "modulation_suppressed_count": 6,
+        "modulation_request_ticks": [
+          650,
+          743
+        ],
+        "warnings": {}
+      },
+      "spine_chemistry": {
+        "tick_count": 400,
+        "high_weight_tick_count": 230,
+        "top_k_count_distribution": {
+          "n": 230,
+          "mean": 5.0,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p99": 5.0,
+          "max": 5.0
+        },
+        "max_activation_distribution": {
+          "n": 230,
+          "mean": 1.964031,
+          "p50": 2.0,
+          "p90": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        },
+        "mean_activation_distribution": {
+          "n": 230,
+          "mean": 1.275147,
+          "p50": 1.277757,
+          "p90": 1.351351,
+          "p99": 1.354595,
+          "max": 1.618378
+        },
+        "activation_value_gt_1_count": 684,
+        "activation_value_count": 1150,
+        "all_top_k_values_equal_ticks": 0,
+        "last_10_ticks": []
+      },
+      "hippocampus_chemistry": {
+        "retrieval_event_count": 400,
+        "accepted_count": 356,
+        "rejected_by_threshold_count": 4,
+        "retrieval_threshold_distribution": {
+          "n": 400,
+          "mean": 0.471413,
+          "p50": 0.460273,
+          "p90": 0.5,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "best_similarity_distribution": {
+          "n": 360,
+          "mean": 0.96291,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        }
+      },
+      "memory_current_bytes": 2358129,
+      "memory_peak_bytes": 2396233,
+      "memory_peak_mib": 2.285226
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "completed": true,
+      "error": null,
+      "bus": {
+        "events": 2440,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Spine": 420,
+          "Hippocampus": 406,
+          "Workspace": 1214,
+          "Glia": 420,
+          "Retina": 400
+        },
+        "topic_counts": {
+          "glia.modulation": 14,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 14,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 401,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 40.430000000000305,
+        "warnings": {
+          "STALE_PREDICTION": 31
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "situation_counts": {
+          "SURPRISED": 44,
+          "ROUTINE": 356
+        },
+        "situation_histogram": {
+          "SURPRISED": 0.11,
+          "ROUTINE": 0.89
+        },
+        "valid_prediction_count": 325,
+        "valid_surprise_count": 0,
+        "valid_surprise_rate": 0.0,
+        "valid_surprise_value_distribution": {
+          "n": 325,
+          "mean": 0.017436,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p99": 0.333333,
+          "max": 0.333333
+        },
+        "stale_prediction_count": 31,
+        "no_retrieval_count": 44,
+        "modulation_request_count": 14,
+        "modulation_suppressed_count": 30,
+        "modulation_request_ticks": [
+          609,
+          621,
+          651,
+          680,
+          701,
+          743,
+          753,
+          820,
+          851,
+          860,
+          872,
+          891,
+          903,
+          984
+        ],
+        "warnings": {
+          "STALE_PREDICTION": 31
+        }
+      },
+      "spine_chemistry": {
+        "tick_count": 400,
+        "high_weight_tick_count": 371,
+        "top_k_count_distribution": {
+          "n": 371,
+          "mean": 5.0,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p99": 5.0,
+          "max": 5.0
+        },
+        "max_activation_distribution": {
+          "n": 371,
+          "mean": 2.0,
+          "p50": 2.0,
+          "p90": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        },
+        "mean_activation_distribution": {
+          "n": 371,
+          "mean": 1.306109,
+          "p50": 1.305946,
+          "p90": 1.352542,
+          "p99": 1.618378,
+          "max": 1.6792
+        },
+        "activation_value_gt_1_count": 1106,
+        "activation_value_count": 1855,
+        "all_top_k_values_equal_ticks": 0,
+        "last_10_ticks": []
+      },
+      "hippocampus_chemistry": {
+        "retrieval_event_count": 400,
+        "accepted_count": 356,
+        "rejected_by_threshold_count": 4,
+        "retrieval_threshold_distribution": {
+          "n": 400,
+          "mean": 0.453625,
+          "p50": 0.45,
+          "p90": 0.45,
+          "p99": 0.5,
+          "max": 0.5
+        },
+        "best_similarity_distribution": {
+          "n": 360,
+          "mean": 0.96291,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        }
+      },
+      "memory_current_bytes": 2360053,
+      "memory_peak_bytes": 2397877,
+      "memory_peak_mib": 2.286794
+    }
+  },
+  "comparison_vs_s4": {
+    "A_predictive": {
+      "s4_situation_histogram": {
+        "ROUTINE": 0.0375,
+        "SURPRISED": 0.7375,
+        "FUSED": 0.225
+      },
+      "s5_situation_histogram": {
+        "ROUTINE": 0.98,
+        "SURPRISED": 0.02
+      },
+      "s4_fused_warnings": 9,
+      "s5_fused_warnings": 0
+    },
+    "B1_retrieval": {
+      "s4_situation_histogram": {
+        "SURPRISED": 0.1,
+        "ROUTINE": 0.9
+      },
+      "s5_situation_histogram": {
+        "SURPRISED": 0.11,
+        "ROUTINE": 0.89
+      },
+      "s4_fused_warnings": 0,
+      "s5_fused_warnings": 0
+    }
+  }
+}

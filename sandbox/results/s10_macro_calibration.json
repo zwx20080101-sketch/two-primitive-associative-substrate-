@@ -1,0 +1,415 @@
+{
+  "stage": "S10",
+  "status": "HALT",
+  "halt": {
+    "code": "D_SIGNAL_NON_DISCRIMINATIVE",
+    "message": "base=1.000000, raised=1.000000, maximum=0.95"
+  },
+  "method": {
+    "formal_seed": 20261103,
+    "formal_ticks": 2000,
+    "formal_shift_tick": 1000,
+    "phase1_hazard_rows": [
+      9
+    ],
+    "phase2_hazard_rows": [
+      0,
+      1,
+      2
+    ],
+    "phase2_reset_position": [
+      5,
+      7
+    ],
+    "diagnostic_seed": 20261104,
+    "diagnostic_ticks": 400
+  },
+  "diagnostic": {
+    "completed": true,
+    "halt": null,
+    "events": [
+      {
+        "action_tick": 1,
+        "surprise_tick": 3,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 0.400005,
+        "surprise_timestamp": 0.42000000000000004,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 7,
+        "surprise_tick": 11,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_6",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 1.3000100000000003,
+        "surprise_timestamp": 1.3200000000000003,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 12,
+        "surprise_tick": 14,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_8",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 1.7000170000000001,
+        "surprise_timestamp": 1.7200000000000006,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 52,
+        "surprise_tick": 54,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_4_8",
+          "v:V_EDGE_6_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 6.000056999999999,
+        "surprise_timestamp": 6.019999999999995,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 92,
+        "surprise_tick": 94,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_7",
+          "v:V_EDGE_6_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 10.100096999999996,
+        "surprise_timestamp": 10.119999999999981,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 102,
+        "surprise_tick": 104,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_6_8",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 11.200106999999996,
+        "surprise_timestamp": 11.219999999999978,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 122,
+        "surprise_tick": 124,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_8_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 13.400126999999994,
+        "surprise_timestamp": 13.41999999999997,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 172,
+        "surprise_tick": 174,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_8_8",
+          "v:V_EDGE_9_8"
+        ],
+        "action_done_timestamp": 18.700177000000046,
+        "surprise_timestamp": 18.72,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 201,
+        "surprise_tick": 203,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_5_7",
+          "v:V_EDGE_5_8",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 21.700205000000096,
+        "surprise_timestamp": 21.72000000000004,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 222,
+        "surprise_tick": 224,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_4_8",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 24.000227000000137,
+        "surprise_timestamp": 24.020000000000074,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 229,
+        "surprise_tick": 231,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_4_9",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 24.800231000000146,
+        "surprise_timestamp": 24.820000000000086,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 242,
+        "surprise_tick": 244,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_6_8",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 26.200247000000175,
+        "surprise_timestamp": 26.220000000000105,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 332,
+        "surprise_tick": 334,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_8_8",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 35.50033700000007,
+        "surprise_timestamp": 35.52000000000024,
+        "dopamine_threshold": 0.05
+      },
+      {
+        "action_tick": 372,
+        "surprise_tick": 374,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "DOWN",
+        "visual_nodes": [
+          "v:V_EDGE_0_0",
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_2"
+        ],
+        "action_done_timestamp": 39.60037699999986,
+        "surprise_timestamp": 39.620000000000296,
+        "dopamine_threshold": 0.05
+      }
+    ],
+    "unresolved_count": 0,
+    "memory_peak_mib": 3.755398,
+    "bus": {
+      "events": 3431,
+      "world_ticks_seeded": 1,
+      "world_ticks_processed": 400,
+      "done_counts": {
+        "Retina": 400,
+        "Spine": 899,
+        "Glia": 407,
+        "Hippocampus": 407,
+        "Workspace": 1200,
+        "World": 925
+      },
+      "topic_counts": {
+        "hippocampus.context": 400,
+        "hippocampus.danger_signal": 23,
+        "hippocampus.surprise": 400,
+        "proprio.output": 400,
+        "retina.flash_signal": 7,
+        "retina.output": 400,
+        "spine.action_command": 23,
+        "spine.action_dispatch": 23,
+        "spine.activation": 407,
+        "workspace.log": 400,
+        "world.action_done": 46,
+        "world.random_decision": 40,
+        "world.sample": 399,
+        "world.tick": 400,
+        "world.update": 63
+      },
+      "max_queue_backlog": 15,
+      "empty_queue_exits": 0,
+      "no_progress_cycles": 0,
+      "fallback_trigger_count": 0,
+      "current_simulation_time": 42.430000000000334
+    }
+  },
+  "threshold_calibration": {
+    "stage": "S10-diagnostic",
+    "seed": 20261104,
+    "world_ticks": 400,
+    "shift_tick": 200,
+    "status": "HALT",
+    "selection_rule": {
+      "raise_if_base_rate_gt": 0.9,
+      "halt_if_raised_rate_gt": 0.95
+    },
+    "base": {
+      "threshold": 0.05,
+      "resolved_count": 14,
+      "positive_count": 14,
+      "negative_count": 0,
+      "positive_rate": 1.0,
+      "by_action": {
+        "UP": {
+          "resolved_count": 1,
+          "positive_count": 1,
+          "positive_rate": 1.0
+        },
+        "DOWN": {
+          "resolved_count": 13,
+          "positive_count": 13,
+          "positive_rate": 1.0
+        },
+        "LEFT": {
+          "resolved_count": 0,
+          "positive_count": 0,
+          "positive_rate": null
+        },
+        "RIGHT": {
+          "resolved_count": 0,
+          "positive_count": 0,
+          "positive_rate": null
+        }
+      }
+    },
+    "raised": {
+      "threshold": 0.15,
+      "resolved_count": 14,
+      "positive_count": 14,
+      "negative_count": 0,
+      "positive_rate": 1.0,
+      "by_action": {
+        "UP": {
+          "resolved_count": 1,
+          "positive_count": 1,
+          "positive_rate": 1.0
+        },
+        "DOWN": {
+          "resolved_count": 13,
+          "positive_count": 13,
+          "positive_rate": 1.0
+        },
+        "LEFT": {
+          "resolved_count": 0,
+          "positive_count": 0,
+          "positive_rate": null
+        },
+        "RIGHT": {
+          "resolved_count": 0,
+          "positive_count": 0,
+          "positive_rate": null
+        }
+      }
+    },
+    "selected_threshold": 0.15,
+    "formal_threshold_may_change": false,
+    "raised_due_to_base_rate": true,
+    "halt": {
+      "code": "D_SIGNAL_NON_DISCRIMINATIVE",
+      "message": "base=1.000000, raised=1.000000, maximum=0.95"
+    }
+  },
+  "formal_run": null,
+  "limited_conclusion": "S10 only tests single-step immediate-Valence driven macro co-occurrence plasticity; it does not establish causal reasoning."
+}

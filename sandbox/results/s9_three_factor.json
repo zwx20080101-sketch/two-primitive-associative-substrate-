@@ -1,0 +1,1505 @@
+{
+  "stage": "S9",
+  "world_ticks": 2000,
+  "seed": 20261103,
+  "status": "HALT",
+  "halt": {
+    "code": "INSUFFICIENT_DANGER_SAMPLES",
+    "message": "phase2=24, minimum=30"
+  },
+  "method": {
+    "phase1": {
+      "ticks": [
+        1,
+        1000
+      ],
+      "hazard_row": 9,
+      "safe_direction": "UP"
+    },
+    "phase2": {
+      "ticks": [
+        1001,
+        2000
+      ],
+      "hazard_row": 0,
+      "safe_direction": "DOWN"
+    },
+    "exploration_rate": 0.1,
+    "visual_cache_seconds": 0.5,
+    "delta_pool": 1.0,
+    "w_max": 10.0,
+    "dopamine_threshold": 0.05,
+    "selection_tie_order": [
+      "highest score",
+      "latest action-weight update",
+      "uniform PRNG among remaining ties"
+    ]
+  },
+  "node_selection": {
+    "scan_completed": true,
+    "selected_node": "v:V_EDGE_2_7",
+    "selected_scan_counts": {
+      "node": "v:V_EDGE_2_7",
+      "phase1_activations": 47,
+      "phase2_activations": 25,
+      "minimum": 25,
+      "total": 72
+    },
+    "final_counts": {
+      "phase1": 0,
+      "phase2": 0
+    },
+    "top_candidates": [
+      {
+        "node": "v:V_EDGE_2_7",
+        "phase1_activations": 47,
+        "phase2_activations": 25,
+        "minimum": 25,
+        "total": 72
+      },
+      {
+        "node": "v:V_EDGE_5_6",
+        "phase1_activations": 17,
+        "phase2_activations": 20,
+        "minimum": 17,
+        "total": 37
+      },
+      {
+        "node": "v:V_EDGE_1_7",
+        "phase1_activations": 17,
+        "phase2_activations": 15,
+        "minimum": 15,
+        "total": 32
+      },
+      {
+        "node": "v:V_EDGE_2_8",
+        "phase1_activations": 97,
+        "phase2_activations": 11,
+        "minimum": 11,
+        "total": 108
+      }
+    ]
+  },
+  "phase1_end_preference": {
+    "tick_range": [
+      801,
+      1000
+    ],
+    "decision_count": 3,
+    "counts": {
+      "UP": 3,
+      "DOWN": 0,
+      "LEFT": 0,
+      "RIGHT": 0
+    },
+    "proportions": {
+      "UP": 1.0,
+      "DOWN": 0.0,
+      "LEFT": 0.0,
+      "RIGHT": 0.0
+    }
+  },
+  "phase2_end_preference": {
+    "tick_range": [
+      1801,
+      2000
+    ],
+    "decision_count": 2,
+    "counts": {
+      "UP": 2,
+      "DOWN": 0,
+      "LEFT": 0,
+      "RIGHT": 0
+    },
+    "proportions": {
+      "UP": 1.0,
+      "DOWN": 0.0,
+      "LEFT": 0.0,
+      "RIGHT": 0.0
+    }
+  },
+  "phase2_early_200": {
+    "tick_range": [
+      1001,
+      1200
+    ],
+    "decision_count": 14,
+    "counts": {
+      "UP": 14,
+      "DOWN": 0,
+      "LEFT": 0,
+      "RIGHT": 0
+    },
+    "proportions": {
+      "UP": 1.0,
+      "DOWN": 0.0,
+      "LEFT": 0.0,
+      "RIGHT": 0.0
+    }
+  },
+  "old_polarization_rate": 1.0,
+  "phase2_danger_decisions": 24,
+  "first_explore_down_tick": null,
+  "selection_crossover": null,
+  "tracked_weights": {
+    "phase1_end_up": 0.0,
+    "phase1_end_down": 0.0,
+    "phase1_end_up_last_updated_tick": null,
+    "phase1_end_down_last_updated_tick": null,
+    "final_up": 0.0,
+    "final_down": 0.0,
+    "snapshots_every_200_ticks": [
+      {
+        "tick": 200,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 400,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 600,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 800,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 1000,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 1200,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 1400,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 1600,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 1800,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      },
+      {
+        "tick": 2000,
+        "up_weight": 0.0,
+        "down_weight": 0.0,
+        "up_last_updated_tick": null,
+        "down_last_updated_tick": null
+      }
+    ]
+  },
+  "dopamine": {
+    "resolved_count": 28,
+    "positive_count": 28,
+    "trigger_rate": 1.0,
+    "unresolved_count": 0,
+    "first_positive_chain": {
+      "action_tick": 1,
+      "surprise_tick": 3,
+      "surprise_before": 1.0,
+      "surprise_after": 0.0,
+      "delta_s": 1.0,
+      "dopamine": 1.0,
+      "action": "UP",
+      "visual_nodes": [
+        "v:V_EDGE_0_9",
+        "v:V_EDGE_1_9",
+        "v:V_EDGE_2_9",
+        "v:V_EDGE_5_5",
+        "v:V_EDGE_9_9"
+      ],
+      "action_done_timestamp": 0.400005,
+      "surprise_timestamp": 0.42000000000000004
+    },
+    "events": [
+      {
+        "action_tick": 1,
+        "surprise_tick": 3,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 0.400005,
+        "surprise_timestamp": 0.42000000000000004
+      },
+      {
+        "action_tick": 7,
+        "surprise_tick": 11,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 1.3000100000000003,
+        "surprise_timestamp": 1.3200000000000003
+      },
+      {
+        "action_tick": 12,
+        "surprise_tick": 14,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_2",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 1.7000170000000001,
+        "surprise_timestamp": 1.7200000000000006
+      },
+      {
+        "action_tick": 19,
+        "surprise_tick": 21,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_1",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 2.5000210000000003,
+        "surprise_timestamp": 2.5200000000000014
+      },
+      {
+        "action_tick": 42,
+        "surprise_tick": 44,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_3",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 4.900046999999999,
+        "surprise_timestamp": 4.919999999999999
+      },
+      {
+        "action_tick": 82,
+        "surprise_tick": 84,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_4_3",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 9.000086999999997,
+        "surprise_timestamp": 9.019999999999985
+      },
+      {
+        "action_tick": 89,
+        "surprise_tick": 91,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_4_2",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 9.800090999999997,
+        "surprise_timestamp": 9.819999999999983
+      },
+      {
+        "action_tick": 152,
+        "surprise_tick": 154,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_3_3",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 16.200157,
+        "surprise_timestamp": 16.219999999999963
+      },
+      {
+        "action_tick": 159,
+        "surprise_tick": 161,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_3_2",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 17.00016100000001,
+        "surprise_timestamp": 17.019999999999975
+      },
+      {
+        "action_tick": 172,
+        "surprise_tick": 174,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_3_1",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 18.40017700000004,
+        "surprise_timestamp": 18.419999999999995
+      },
+      {
+        "action_tick": 422,
+        "surprise_tick": 424,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_1",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 43.70042699999964,
+        "surprise_timestamp": 43.720000000000354
+      },
+      {
+        "action_tick": 682,
+        "surprise_tick": 684,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_2",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 69.90068699999824,
+        "surprise_timestamp": 69.9200000000003
+      },
+      {
+        "action_tick": 902,
+        "surprise_tick": 904,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_1",
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 92.10090699999705,
+        "surprise_timestamp": 92.11999999999904
+      },
+      {
+        "action_tick": 962,
+        "surprise_tick": 964,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_9_9"
+        ],
+        "action_done_timestamp": 98.20096699999672,
+        "surprise_timestamp": 98.21999999999869
+      },
+      {
+        "action_tick": 1001,
+        "surprise_tick": 1003,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_2",
+          "v:V_EDGE_1_2",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 102.20100499999651,
+        "surprise_timestamp": 102.21999999999846
+      },
+      {
+        "action_tick": 1007,
+        "surprise_tick": 1011,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_1_1",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 103.10100999999648,
+        "surprise_timestamp": 103.11999999999841
+      },
+      {
+        "action_tick": 1032,
+        "surprise_tick": 1034,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_2_1",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 105.60103699999632,
+        "surprise_timestamp": 105.61999999999827
+      },
+      {
+        "action_tick": 1062,
+        "surprise_tick": 1064,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_3_1",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 108.80106699999615,
+        "surprise_timestamp": 108.81999999999809
+      },
+      {
+        "action_tick": 1082,
+        "surprise_tick": 1084,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_4_1",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 111.00108699999603,
+        "surprise_timestamp": 111.01999999999796
+      },
+      {
+        "action_tick": 1132,
+        "surprise_tick": 1134,
+        "surprise_before": 0.8888888888888888,
+        "surprise_after": 0.0,
+        "delta_s": 0.8888888888888888,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_1",
+          "v:V_EDGE_6_0",
+          "v:V_EDGE_6_1",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 116.10113699999576,
+        "surprise_timestamp": 116.11999999999767
+      },
+      {
+        "action_tick": 1162,
+        "surprise_tick": 1164,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_6_1",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_7_1",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 119.40116699999558,
+        "surprise_timestamp": 119.41999999999749
+      },
+      {
+        "action_tick": 1222,
+        "surprise_tick": 1224,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_8_1",
+          "v:V_EDGE_9_0",
+          "v:V_EDGE_9_1"
+        ],
+        "action_done_timestamp": 125.80122699999524,
+        "surprise_timestamp": 125.81999999999712
+      },
+      {
+        "action_tick": 1282,
+        "surprise_tick": 1284,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_7_1",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_8_1"
+        ],
+        "action_done_timestamp": 132.00128699999541,
+        "surprise_timestamp": 132.01999999999677
+      },
+      {
+        "action_tick": 1382,
+        "surprise_tick": 1384,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_7_1",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 142.1013869999963,
+        "surprise_timestamp": 142.1199999999962
+      },
+      {
+        "action_tick": 1502,
+        "surprise_tick": 1504,
+        "surprise_before": 0.5714285714285714,
+        "surprise_after": 0.0,
+        "delta_s": 0.5714285714285714,
+        "dopamine": 1.0,
+        "action": "LEFT",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_6_1",
+          "v:V_EDGE_6_2",
+          "v:V_EDGE_7_0",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 154.20150699999735,
+        "surprise_timestamp": 154.2199999999955
+      },
+      {
+        "action_tick": 1662,
+        "surprise_tick": 1664,
+        "surprise_before": 0.5714285714285714,
+        "surprise_after": 0.0,
+        "delta_s": 0.5714285714285714,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_5_2",
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_6_2"
+        ],
+        "action_done_timestamp": 170.30166699999876,
+        "surprise_timestamp": 170.3199999999946
+      },
+      {
+        "action_tick": 1762,
+        "surprise_tick": 1764,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_6_2",
+          "v:V_EDGE_6_3",
+          "v:V_EDGE_7_2",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 180.40176699999964,
+        "surprise_timestamp": 180.41999999999402
+      },
+      {
+        "action_tick": 1842,
+        "surprise_tick": 1844,
+        "surprise_before": 1.0,
+        "surprise_after": 0.0,
+        "delta_s": 1.0,
+        "dopamine": 1.0,
+        "action": "UP",
+        "visual_nodes": [
+          "v:V_EDGE_5_5",
+          "v:V_EDGE_7_2",
+          "v:V_EDGE_8_0",
+          "v:V_EDGE_8_2",
+          "v:V_EDGE_9_0"
+        ],
+        "action_done_timestamp": 188.50184700000034,
+        "surprise_timestamp": 188.51999999999356
+      }
+    ]
+  },
+  "weights": {
+    "update_count": 141,
+    "nonzero_edge_count": 37,
+    "distribution": {
+      "n": 37,
+      "mean": 2.208494,
+      "p50": 0.999149,
+      "p90": 8.399998,
+      "p99": 8.748213,
+      "max": 8.748213
+    },
+    "pvariance": 7.159072374401205,
+    "saturated": false,
+    "top_5_edges": [
+      {
+        "visual_node": "v:V_EDGE_0_9",
+        "action": "UP",
+        "final_weight": 8.748212533169996,
+        "updates": [
+          {
+            "tick": 3,
+            "timestamp": 0.42000000000000004,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 0.0,
+            "delta": 0.599999880000024,
+            "new_weight": 0.599999880000024
+          },
+          {
+            "tick": 11,
+            "timestamp": 1.3200000000000003,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 0.599999880000024,
+            "delta": 0.599999880000024,
+            "new_weight": 1.199999760000048
+          },
+          {
+            "tick": 14,
+            "timestamp": 1.7200000000000006,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 1.199999760000048,
+            "delta": 0.5999998800000241,
+            "new_weight": 1.7999996400000722
+          },
+          {
+            "tick": 21,
+            "timestamp": 2.5200000000000014,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 1.7999996400000722,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.399999520000096
+          },
+          {
+            "tick": 44,
+            "timestamp": 4.919999999999999,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 2.399999520000096,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.99999940000012
+          },
+          {
+            "tick": 84,
+            "timestamp": 9.019999999999985,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 2.99999940000012,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.599999280000144
+          },
+          {
+            "tick": 91,
+            "timestamp": 9.819999999999983,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 3.599999280000144,
+            "delta": 0.5999998800000239,
+            "new_weight": 4.199999160000168
+          },
+          {
+            "tick": 154,
+            "timestamp": 16.219999999999963,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 4.199999160000168,
+            "delta": 0.5999998800000244,
+            "new_weight": 4.799999040000192
+          },
+          {
+            "tick": 161,
+            "timestamp": 17.019999999999975,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 4.799999040000192,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.3999989200002165
+          },
+          {
+            "tick": 174,
+            "timestamp": 18.419999999999995,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 5.3999989200002165,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.999998800000241
+          },
+          {
+            "tick": 424,
+            "timestamp": 43.720000000000354,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 5.999998800000241,
+            "delta": 0.5999998800000244,
+            "new_weight": 6.599998680000265
+          },
+          {
+            "tick": 684,
+            "timestamp": 69.9200000000003,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 6.599998680000265,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.19999856000029
+          },
+          {
+            "tick": 904,
+            "timestamp": 92.11999999999904,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 7.19999856000029,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.799998440000314
+          },
+          {
+            "tick": 964,
+            "timestamp": 98.21999999999869,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 7.799998440000314,
+            "delta": 0.5999998800000235,
+            "new_weight": 8.399998320000337
+          },
+          {
+            "tick": 1664,
+            "timestamp": 170.3199999999946,
+            "visual_node": "v:V_EDGE_0_9",
+            "action": "UP",
+            "previous_weight": 8.399998320000337,
+            "delta": 0.3482142131696584,
+            "new_weight": 8.748212533169996
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_1_9",
+        "action": "UP",
+        "final_weight": 8.748212533169996,
+        "updates": [
+          {
+            "tick": 3,
+            "timestamp": 0.42000000000000004,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 0.0,
+            "delta": 0.599999880000024,
+            "new_weight": 0.599999880000024
+          },
+          {
+            "tick": 11,
+            "timestamp": 1.3200000000000003,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 0.599999880000024,
+            "delta": 0.599999880000024,
+            "new_weight": 1.199999760000048
+          },
+          {
+            "tick": 14,
+            "timestamp": 1.7200000000000006,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 1.199999760000048,
+            "delta": 0.5999998800000241,
+            "new_weight": 1.7999996400000722
+          },
+          {
+            "tick": 21,
+            "timestamp": 2.5200000000000014,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 1.7999996400000722,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.399999520000096
+          },
+          {
+            "tick": 44,
+            "timestamp": 4.919999999999999,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 2.399999520000096,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.99999940000012
+          },
+          {
+            "tick": 84,
+            "timestamp": 9.019999999999985,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 2.99999940000012,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.599999280000144
+          },
+          {
+            "tick": 91,
+            "timestamp": 9.819999999999983,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 3.599999280000144,
+            "delta": 0.5999998800000239,
+            "new_weight": 4.199999160000168
+          },
+          {
+            "tick": 154,
+            "timestamp": 16.219999999999963,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 4.199999160000168,
+            "delta": 0.5999998800000244,
+            "new_weight": 4.799999040000192
+          },
+          {
+            "tick": 161,
+            "timestamp": 17.019999999999975,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 4.799999040000192,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.3999989200002165
+          },
+          {
+            "tick": 174,
+            "timestamp": 18.419999999999995,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 5.3999989200002165,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.999998800000241
+          },
+          {
+            "tick": 424,
+            "timestamp": 43.720000000000354,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 5.999998800000241,
+            "delta": 0.5999998800000244,
+            "new_weight": 6.599998680000265
+          },
+          {
+            "tick": 684,
+            "timestamp": 69.9200000000003,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 6.599998680000265,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.19999856000029
+          },
+          {
+            "tick": 904,
+            "timestamp": 92.11999999999904,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 7.19999856000029,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.799998440000314
+          },
+          {
+            "tick": 964,
+            "timestamp": 98.21999999999869,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 7.799998440000314,
+            "delta": 0.5999998800000235,
+            "new_weight": 8.399998320000337
+          },
+          {
+            "tick": 1664,
+            "timestamp": 170.3199999999946,
+            "visual_node": "v:V_EDGE_1_9",
+            "action": "UP",
+            "previous_weight": 8.399998320000337,
+            "delta": 0.3482142131696584,
+            "new_weight": 8.748212533169996
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_2_9",
+        "action": "UP",
+        "final_weight": 8.399998320000337,
+        "updates": [
+          {
+            "tick": 3,
+            "timestamp": 0.42000000000000004,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 0.0,
+            "delta": 0.599999880000024,
+            "new_weight": 0.599999880000024
+          },
+          {
+            "tick": 11,
+            "timestamp": 1.3200000000000003,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 0.599999880000024,
+            "delta": 0.599999880000024,
+            "new_weight": 1.199999760000048
+          },
+          {
+            "tick": 14,
+            "timestamp": 1.7200000000000006,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 1.199999760000048,
+            "delta": 0.5999998800000241,
+            "new_weight": 1.7999996400000722
+          },
+          {
+            "tick": 21,
+            "timestamp": 2.5200000000000014,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 1.7999996400000722,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.399999520000096
+          },
+          {
+            "tick": 44,
+            "timestamp": 4.919999999999999,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 2.399999520000096,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.99999940000012
+          },
+          {
+            "tick": 84,
+            "timestamp": 9.019999999999985,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 2.99999940000012,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.599999280000144
+          },
+          {
+            "tick": 91,
+            "timestamp": 9.819999999999983,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 3.599999280000144,
+            "delta": 0.5999998800000239,
+            "new_weight": 4.199999160000168
+          },
+          {
+            "tick": 154,
+            "timestamp": 16.219999999999963,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 4.199999160000168,
+            "delta": 0.5999998800000244,
+            "new_weight": 4.799999040000192
+          },
+          {
+            "tick": 161,
+            "timestamp": 17.019999999999975,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 4.799999040000192,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.3999989200002165
+          },
+          {
+            "tick": 174,
+            "timestamp": 18.419999999999995,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 5.3999989200002165,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.999998800000241
+          },
+          {
+            "tick": 424,
+            "timestamp": 43.720000000000354,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 5.999998800000241,
+            "delta": 0.5999998800000244,
+            "new_weight": 6.599998680000265
+          },
+          {
+            "tick": 684,
+            "timestamp": 69.9200000000003,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 6.599998680000265,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.19999856000029
+          },
+          {
+            "tick": 904,
+            "timestamp": 92.11999999999904,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 7.19999856000029,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.799998440000314
+          },
+          {
+            "tick": 964,
+            "timestamp": 98.21999999999869,
+            "visual_node": "v:V_EDGE_2_9",
+            "action": "UP",
+            "previous_weight": 7.799998440000314,
+            "delta": 0.5999998800000235,
+            "new_weight": 8.399998320000337
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_9_9",
+        "action": "UP",
+        "final_weight": 8.399998320000337,
+        "updates": [
+          {
+            "tick": 3,
+            "timestamp": 0.42000000000000004,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 0.0,
+            "delta": 0.599999880000024,
+            "new_weight": 0.599999880000024
+          },
+          {
+            "tick": 11,
+            "timestamp": 1.3200000000000003,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 0.599999880000024,
+            "delta": 0.599999880000024,
+            "new_weight": 1.199999760000048
+          },
+          {
+            "tick": 14,
+            "timestamp": 1.7200000000000006,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 1.199999760000048,
+            "delta": 0.5999998800000241,
+            "new_weight": 1.7999996400000722
+          },
+          {
+            "tick": 21,
+            "timestamp": 2.5200000000000014,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 1.7999996400000722,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.399999520000096
+          },
+          {
+            "tick": 44,
+            "timestamp": 4.919999999999999,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 2.399999520000096,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.99999940000012
+          },
+          {
+            "tick": 84,
+            "timestamp": 9.019999999999985,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 2.99999940000012,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.599999280000144
+          },
+          {
+            "tick": 91,
+            "timestamp": 9.819999999999983,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 3.599999280000144,
+            "delta": 0.5999998800000239,
+            "new_weight": 4.199999160000168
+          },
+          {
+            "tick": 154,
+            "timestamp": 16.219999999999963,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 4.199999160000168,
+            "delta": 0.5999998800000244,
+            "new_weight": 4.799999040000192
+          },
+          {
+            "tick": 161,
+            "timestamp": 17.019999999999975,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 4.799999040000192,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.3999989200002165
+          },
+          {
+            "tick": 174,
+            "timestamp": 18.419999999999995,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 5.3999989200002165,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.999998800000241
+          },
+          {
+            "tick": 424,
+            "timestamp": 43.720000000000354,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 5.999998800000241,
+            "delta": 0.5999998800000244,
+            "new_weight": 6.599998680000265
+          },
+          {
+            "tick": 684,
+            "timestamp": 69.9200000000003,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 6.599998680000265,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.19999856000029
+          },
+          {
+            "tick": 904,
+            "timestamp": 92.11999999999904,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 7.19999856000029,
+            "delta": 0.5999998800000244,
+            "new_weight": 7.799998440000314
+          },
+          {
+            "tick": 964,
+            "timestamp": 98.21999999999869,
+            "visual_node": "v:V_EDGE_9_9",
+            "action": "UP",
+            "previous_weight": 7.799998440000314,
+            "delta": 0.5999998800000235,
+            "new_weight": 8.399998320000337
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_9_0",
+        "action": "UP",
+        "final_weight": 6.402121457801269,
+        "updates": [
+          {
+            "tick": 1003,
+            "timestamp": 102.21999999999846,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 0.0,
+            "delta": 0.49999991666668053,
+            "new_weight": 0.49999991666668053
+          },
+          {
+            "tick": 1011,
+            "timestamp": 103.11999999999841,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 0.49999991666668053,
+            "delta": 0.599999880000024,
+            "new_weight": 1.0999997966667046
+          },
+          {
+            "tick": 1034,
+            "timestamp": 105.61999999999827,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 1.0999997966667046,
+            "delta": 0.5999998800000239,
+            "new_weight": 1.6999996766667285
+          },
+          {
+            "tick": 1064,
+            "timestamp": 108.81999999999809,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 1.6999996766667285,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.2999995566667524
+          },
+          {
+            "tick": 1084,
+            "timestamp": 111.01999999999796,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 2.2999995566667524,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.8999994366667763
+          },
+          {
+            "tick": 1134,
+            "timestamp": 116.11999999999767,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 2.8999994366667763,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.4999993166668
+          },
+          {
+            "tick": 1164,
+            "timestamp": 119.41999999999749,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 3.4999993166668,
+            "delta": 0.5999998800000244,
+            "new_weight": 4.0999991966668246
+          },
+          {
+            "tick": 1224,
+            "timestamp": 125.81999999999712,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 4.0999991966668246,
+            "delta": 0.5732482859345467,
+            "new_weight": 4.673247482601371
+          },
+          {
+            "tick": 1384,
+            "timestamp": 142.1199999999962,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 4.673247482601371,
+            "delta": 0.6046053935552074,
+            "new_weight": 5.277852876156579
+          },
+          {
+            "tick": 1764,
+            "timestamp": 180.41999999999402,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 5.277852876156579,
+            "delta": 0.5510202957101438,
+            "new_weight": 5.828873171866722
+          },
+          {
+            "tick": 1844,
+            "timestamp": 188.51999999999356,
+            "visual_node": "v:V_EDGE_9_0",
+            "action": "UP",
+            "previous_weight": 5.828873171866722,
+            "delta": 0.5732482859345467,
+            "new_weight": 6.402121457801269
+          }
+        ]
+      }
+    ]
+  },
+  "shadow": {
+    "snapshot_count": 2000,
+    "decision_count": 42,
+    "action_command_count": 0,
+    "world_update_count": 0,
+    "direction_counts": {
+      "UP": 10,
+      "DOWN": 12,
+      "LEFT": 7,
+      "RIGHT": 13
+    },
+    "uniformity": {
+      "chi2": 2.0,
+      "df": 3,
+      "p_value": 0.5724067044708798,
+      "valid": true
+    },
+    "paired_comparison": {
+      "paired_count": 28,
+      "learning_counts": {
+        "UP": 27,
+        "DOWN": 0,
+        "LEFT": 1,
+        "RIGHT": 0
+      },
+      "shadow_counts": {
+        "UP": 7,
+        "DOWN": 7,
+        "LEFT": 4,
+        "RIGHT": 10
+      }
+    },
+    "chi_square": {
+      "chi2": 30.56470588235294,
+      "df": 3,
+      "p_value": 1.0497310487258965e-06,
+      "valid": true
+    }
+  },
+  "bus": {
+    "events": 16878,
+    "world_ticks_seeded": 1,
+    "world_ticks_processed": 2000,
+    "done_counts": {
+      "Retina": 2000,
+      "Spine": 4312,
+      "Glia": 2041,
+      "Hippocampus": 2041,
+      "Workspace": 6000,
+      "World": 4483,
+      "ShadowAgent": 2042
+    },
+    "topic_counts": {
+      "hippocampus.context": 2000,
+      "hippocampus.danger_signal": 42,
+      "hippocampus.surprise": 2000,
+      "proprio.output": 2000,
+      "retina.flash_signal": 41,
+      "retina.output": 2000,
+      "spine.action_command": 42,
+      "spine.action_dispatch": 42,
+      "spine.activation": 2041,
+      "spine.shadow_decision": 42,
+      "workspace.log": 2000,
+      "world.action_done": 187,
+      "world.random_decision": 200,
+      "world.sample": 1999,
+      "world.tick": 2000,
+      "world.update": 242
+    },
+    "max_queue_backlog": 16,
+    "empty_queue_exits": 0,
+    "no_progress_cycles": 0,
+    "fallback_trigger_count": 0,
+    "current_simulation_time": 204.32999999999265
+  },
+  "memory_scan_mib": 17.147428,
+  "memory_learning_mib": 17.152637
+}

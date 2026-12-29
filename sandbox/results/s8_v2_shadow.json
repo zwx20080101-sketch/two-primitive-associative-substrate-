@@ -1,0 +1,2988 @@
+{
+  "stage": "S8-v2",
+  "world_ticks": 2000,
+  "prng_seed": 20261103,
+  "max_event_backlog": 1000,
+  "status": "PASS",
+  "halt": null,
+  "samples": {
+    "learning_danger_decisions": 46,
+    "shadow_danger_decisions": 46,
+    "paired_direction_samples": 35
+  },
+  "statistics": {
+    "global": {
+      "learning_counts": {
+        "UP": 1,
+        "DOWN": 34,
+        "LEFT": 0,
+        "RIGHT": 0
+      },
+      "shadow_counts": {
+        "UP": 9,
+        "DOWN": 15,
+        "LEFT": 6,
+        "RIGHT": 5
+      },
+      "chi2": 24.76734693877551,
+      "df": 3,
+      "p_value": 1.727019797202622e-05,
+      "valid": true
+    },
+    "ticks_1_1000": {
+      "learning_counts": {
+        "UP": 1,
+        "DOWN": 19
+      },
+      "shadow_counts": {
+        "UP": 5,
+        "DOWN": 10,
+        "RIGHT": 2,
+        "LEFT": 3
+      },
+      "paired_count": 20,
+      "chi2": 10.459770114942529,
+      "df": 3,
+      "p_value": 0.015036297723148788,
+      "valid": true
+    },
+    "ticks_1001_2000": {
+      "learning_counts": {
+        "DOWN": 15
+      },
+      "shadow_counts": {
+        "DOWN": 5,
+        "UP": 4,
+        "RIGHT": 3,
+        "LEFT": 3
+      },
+      "paired_count": 15,
+      "chi2": 15.0,
+      "df": 3,
+      "p_value": 0.0018166489665723234,
+      "valid": true
+    },
+    "shadow_uniformity": {
+      "counts": {
+        "UP": 12,
+        "DOWN": 16,
+        "LEFT": 10,
+        "RIGHT": 8
+      },
+      "chi2": 3.0434782608695654,
+      "df": 3,
+      "p_value": 0.384970141115624,
+      "valid": true
+    }
+  },
+  "learning": {
+    "danger_move_count": 35,
+    "random_move_count": 165,
+    "stuck_at_boundary_count": 11,
+    "stuck_at_center_count": 0,
+    "effective_retreat_rate": 0.7608695652173914,
+    "weight_update_count": 144,
+    "nonzero_weight_edge_count": 40,
+    "weight_distribution": {
+      "n": 40,
+      "mean": 2.029737,
+      "p50": 1.299406,
+      "p90": 3.235895,
+      "p99": 10.0,
+      "max": 10.0
+    },
+    "weight_pvariance": 4.951883310577109,
+    "minimum_update_delta": 0.24517914559115184,
+    "maximum_update_delta": 1.499999250000375,
+    "updates_non_decreasing": true,
+    "weight_snapshots_every_200_ticks": [
+      {
+        "tick": 200,
+        "nonzero_edge_count": 7,
+        "max_weight": 3.855635204702617,
+        "variance": 0.9719053460129705
+      },
+      {
+        "tick": 400,
+        "nonzero_edge_count": 14,
+        "max_weight": 6.746294082660973,
+        "variance": 2.3849826471511992
+      },
+      {
+        "tick": 600,
+        "nonzero_edge_count": 18,
+        "max_weight": 9.016419547932097,
+        "variance": 4.209193703811939
+      },
+      {
+        "tick": 800,
+        "nonzero_edge_count": 20,
+        "max_weight": 10.0,
+        "variance": 4.773385395209916
+      },
+      {
+        "tick": 1000,
+        "nonzero_edge_count": 23,
+        "max_weight": 10.0,
+        "variance": 4.7765177232018585
+      },
+      {
+        "tick": 1200,
+        "nonzero_edge_count": 29,
+        "max_weight": 10.0,
+        "variance": 4.36446545201487
+      },
+      {
+        "tick": 1400,
+        "nonzero_edge_count": 32,
+        "max_weight": 10.0,
+        "variance": 4.366052509694454
+      },
+      {
+        "tick": 1600,
+        "nonzero_edge_count": 36,
+        "max_weight": 10.0,
+        "variance": 4.758792811055225
+      },
+      {
+        "tick": 1800,
+        "nonzero_edge_count": 37,
+        "max_weight": 10.0,
+        "variance": 4.829183662962387
+      },
+      {
+        "tick": 2000,
+        "nonzero_edge_count": 40,
+        "max_weight": 10.0,
+        "variance": 4.951883310577109
+      }
+    ],
+    "weight_saturation": true,
+    "saturated_edges": [
+      {
+        "visual_node": "v:V_EDGE_5_4",
+        "action": "DOWN",
+        "first_cap_tick": 772,
+        "last_change_tick": 772,
+        "unchanged_ticks": 1228
+      }
+    ],
+    "warnings": [
+      "WEIGHT_SATURATION"
+    ],
+    "top_5_edge_histories": [
+      {
+        "visual_node": "v:V_EDGE_5_4",
+        "action": "DOWN",
+        "final_weight": 10.0,
+        "updates": [
+          {
+            "tick": 32,
+            "timestamp": 3.7000369999999996,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 0.0,
+            "delta": 1.499999250000375,
+            "new_weight": 1.499999250000375
+          },
+          {
+            "tick": 39,
+            "timestamp": 4.500040999999999,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 1.499999250000375,
+            "delta": 1.0344824019026202,
+            "new_weight": 2.534481651902995
+          },
+          {
+            "tick": 82,
+            "timestamp": 8.900086999999996,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 2.534481651902995,
+            "delta": 0.5999998800000239,
+            "new_weight": 3.134481531903019
+          },
+          {
+            "tick": 89,
+            "timestamp": 9.700090999999995,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 3.134481531903019,
+            "delta": 0.721153672799598,
+            "new_weight": 3.855635204702617
+          },
+          {
+            "tick": 222,
+            "timestamp": 23.30022700000012,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 3.855635204702617,
+            "delta": 0.6122447730112706,
+            "new_weight": 4.467879977713888
+          },
+          {
+            "tick": 242,
+            "timestamp": 25.400247000000157,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 4.467879977713888,
+            "delta": 0.6122447730112706,
+            "new_weight": 5.080124750725158
+          },
+          {
+            "tick": 252,
+            "timestamp": 26.500257000000175,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 5.080124750725158,
+            "delta": 0.5999998800000244,
+            "new_weight": 5.6801246307251825
+          },
+          {
+            "tick": 302,
+            "timestamp": 31.800307000000267,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 5.6801246307251825,
+            "delta": 0.3790086690069767,
+            "new_weight": 6.059133299732159
+          },
+          {
+            "tick": 342,
+            "timestamp": 36.000347000000076,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 6.059133299732159,
+            "delta": 0.6871607829288138,
+            "new_weight": 6.746294082660973
+          },
+          {
+            "tick": 402,
+            "timestamp": 42.100406999999755,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 6.746294082660973,
+            "delta": 0.6924928148601488,
+            "new_weight": 7.438786897521122
+          },
+          {
+            "tick": 412,
+            "timestamp": 43.2004169999997,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 7.438786897521122,
+            "delta": 0.6122447730112706,
+            "new_weight": 8.051031670532392
+          },
+          {
+            "tick": 522,
+            "timestamp": 54.400526999999116,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 8.051031670532392,
+            "delta": 0.5198242416767638,
+            "new_weight": 8.570855912209156
+          },
+          {
+            "tick": 529,
+            "timestamp": 55.200530999999096,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 8.570855912209156,
+            "delta": 0.4455636357229409,
+            "new_weight": 9.016419547932097
+          },
+          {
+            "tick": 602,
+            "timestamp": 62.60060699999869,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 9.016419547932097,
+            "delta": 0.398454072293303,
+            "new_weight": 9.4148736202254
+          },
+          {
+            "tick": 772,
+            "timestamp": 79.70077699999777,
+            "visual_node": "v:V_EDGE_5_4",
+            "action": "DOWN",
+            "previous_weight": 9.4148736202254,
+            "delta": 0.5851263797746,
+            "new_weight": 10.0
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_3_9",
+        "action": "DOWN",
+        "final_weight": 8.260616646414105,
+        "updates": [
+          {
+            "tick": 342,
+            "timestamp": 36.000347000000076,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 0.0,
+            "delta": 0.45027114460335443,
+            "new_weight": 0.45027114460335443
+          },
+          {
+            "tick": 402,
+            "timestamp": 42.100406999999755,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 0.45027114460335443,
+            "delta": 0.5040143356851694,
+            "new_weight": 0.9542854802885239
+          },
+          {
+            "tick": 522,
+            "timestamp": 54.400526999999116,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 0.9542854802885239,
+            "delta": 0.4190235408994438,
+            "new_weight": 1.3733090211879677
+          },
+          {
+            "tick": 529,
+            "timestamp": 55.200530999999096,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 1.3733090211879677,
+            "delta": 0.3591630350566659,
+            "new_weight": 1.7324720562446336
+          },
+          {
+            "tick": 602,
+            "timestamp": 62.60060699999869,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 1.7324720562446336,
+            "delta": 0.35237199262807706,
+            "new_weight": 2.0848440488727107
+          },
+          {
+            "tick": 772,
+            "timestamp": 79.70077699999777,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 2.0848440488727107,
+            "delta": 0.5510202957101438,
+            "new_weight": 2.6358643445828545
+          },
+          {
+            "tick": 812,
+            "timestamp": 83.80081699999755,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 2.6358643445828545,
+            "delta": 0.5791550277638251,
+            "new_weight": 3.2150193723466796
+          },
+          {
+            "tick": 822,
+            "timestamp": 84.90082699999749,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 3.2150193723466796,
+            "delta": 0.3411078021062792,
+            "new_weight": 3.556127174452959
+          },
+          {
+            "tick": 842,
+            "timestamp": 87.00084699999738,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 3.556127174452959,
+            "delta": 0.5791550277638251,
+            "new_weight": 4.135282202216784
+          },
+          {
+            "tick": 1152,
+            "timestamp": 118.2011569999957,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 4.135282202216784,
+            "delta": 0.5510202957101438,
+            "new_weight": 4.686302497926928
+          },
+          {
+            "tick": 1192,
+            "timestamp": 122.60119699999547,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 4.686302497926928,
+            "delta": 0.48958240007842413,
+            "new_weight": 5.175884898005352
+          },
+          {
+            "tick": 1232,
+            "timestamp": 126.80123699999524,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 5.175884898005352,
+            "delta": 0.48958240007842413,
+            "new_weight": 5.665467298083776
+          },
+          {
+            "tick": 1262,
+            "timestamp": 129.9012669999953,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 5.665467298083776,
+            "delta": 0.5510202957101438,
+            "new_weight": 6.21648759379392
+          },
+          {
+            "tick": 1342,
+            "timestamp": 138.101346999996,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 6.21648759379392,
+            "delta": 0.4912018193757497,
+            "new_weight": 6.707689413169669
+          },
+          {
+            "tick": 1422,
+            "timestamp": 146.2014269999967,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 6.707689413169669,
+            "delta": 0.4301383252250126,
+            "new_weight": 7.137827738394682
+          },
+          {
+            "tick": 1442,
+            "timestamp": 148.30144699999687,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 7.137827738394682,
+            "delta": 0.43355488718907065,
+            "new_weight": 7.571382625583753
+          },
+          {
+            "tick": 1492,
+            "timestamp": 153.4014969999973,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 7.571382625583753,
+            "delta": 0.4440548752392006,
+            "new_weight": 8.015437500822953
+          },
+          {
+            "tick": 1532,
+            "timestamp": 157.50153699999765,
+            "visual_node": "v:V_EDGE_3_9",
+            "action": "DOWN",
+            "previous_weight": 8.015437500822953,
+            "delta": 0.24517914559115184,
+            "new_weight": 8.260616646414105
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_7_8",
+        "action": "DOWN",
+        "final_weight": 8.22151176305432,
+        "updates": [
+          {
+            "tick": 1192,
+            "timestamp": 122.60119699999547,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 0.0,
+            "delta": 0.5439804445315827,
+            "new_weight": 0.5439804445315827
+          },
+          {
+            "tick": 1232,
+            "timestamp": 126.80123699999524,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 0.5439804445315827,
+            "delta": 0.5439804445315827,
+            "new_weight": 1.0879608890631653
+          },
+          {
+            "tick": 1262,
+            "timestamp": 129.9012669999953,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 1.0879608890631653,
+            "delta": 0.6122447730112708,
+            "new_weight": 1.7002056620744361
+          },
+          {
+            "tick": 1272,
+            "timestamp": 131.00127699999538,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 1.7002056620744361,
+            "delta": 0.37142849714287207,
+            "new_weight": 2.071634159217308
+          },
+          {
+            "tick": 1342,
+            "timestamp": 138.101346999996,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 2.071634159217308,
+            "delta": 0.5457797993063891,
+            "new_weight": 2.6174139585236973
+          },
+          {
+            "tick": 1422,
+            "timestamp": 146.2014269999967,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 2.6174139585236973,
+            "delta": 0.6424652580774324,
+            "new_weight": 3.2598792166011297
+          },
+          {
+            "tick": 1442,
+            "timestamp": 148.30144699999687,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 3.2598792166011297,
+            "delta": 0.7002161505300109,
+            "new_weight": 3.9600953671311405
+          },
+          {
+            "tick": 1492,
+            "timestamp": 153.4014969999973,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 3.9600953671311405,
+            "delta": 0.8519814242597912,
+            "new_weight": 4.812076791390932
+          },
+          {
+            "tick": 1532,
+            "timestamp": 157.50153699999765,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 4.812076791390932,
+            "delta": 0.424709230340957,
+            "new_weight": 5.236786021731889
+          },
+          {
+            "tick": 1582,
+            "timestamp": 162.6015869999981,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 5.236786021731889,
+            "delta": 0.5510202957101438,
+            "new_weight": 5.7878063174420324
+          },
+          {
+            "tick": 1622,
+            "timestamp": 166.70162699999844,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 5.7878063174420324,
+            "delta": 0.6923075147929447,
+            "new_weight": 6.480113832234977
+          },
+          {
+            "tick": 1882,
+            "timestamp": 192.80188700000073,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 6.480113832234977,
+            "delta": 0.5776118167298101,
+            "new_weight": 7.057725648964787
+          },
+          {
+            "tick": 1922,
+            "timestamp": 196.90192700000108,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 7.057725648964787,
+            "delta": 0.6127658183793887,
+            "new_weight": 7.670491467344176
+          },
+          {
+            "tick": 1962,
+            "timestamp": 201.00196700000143,
+            "visual_node": "v:V_EDGE_7_8",
+            "action": "DOWN",
+            "previous_weight": 7.670491467344176,
+            "delta": 0.5510202957101438,
+            "new_weight": 8.22151176305432
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_4_7",
+        "action": "DOWN",
+        "final_weight": 6.715117521654521,
+        "updates": [
+          {
+            "tick": 82,
+            "timestamp": 8.900086999999996,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 0.0,
+            "delta": 0.599999880000024,
+            "new_weight": 0.599999880000024
+          },
+          {
+            "tick": 89,
+            "timestamp": 9.700090999999995,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 0.599999880000024,
+            "delta": 0.45432681386374674,
+            "new_weight": 1.0543266938637708
+          },
+          {
+            "tick": 242,
+            "timestamp": 25.400247000000157,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 1.0543266938637708,
+            "delta": 0.6122447730112708,
+            "new_weight": 1.6665714668750415
+          },
+          {
+            "tick": 252,
+            "timestamp": 26.500257000000175,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 1.6665714668750415,
+            "delta": 0.5999998800000239,
+            "new_weight": 2.2665713468750655
+          },
+          {
+            "tick": 302,
+            "timestamp": 31.800307000000267,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 2.2665713468750655,
+            "delta": 0.37900866900697716,
+            "new_weight": 2.6455800158820426
+          },
+          {
+            "tick": 342,
+            "timestamp": 36.000347000000076,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 2.6455800158820426,
+            "delta": 0.6871607829288142,
+            "new_weight": 3.332740798810857
+          },
+          {
+            "tick": 402,
+            "timestamp": 42.100406999999755,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 3.332740798810857,
+            "delta": 0.6232435333741342,
+            "new_weight": 3.955984332184991
+          },
+          {
+            "tick": 412,
+            "timestamp": 43.2004169999997,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 3.955984332184991,
+            "delta": 0.5510202957101433,
+            "new_weight": 4.507004627895134
+          },
+          {
+            "tick": 522,
+            "timestamp": 54.400526999999116,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 4.507004627895134,
+            "delta": 0.46784181750908793,
+            "new_weight": 4.974846445404222
+          },
+          {
+            "tick": 529,
+            "timestamp": 55.200530999999096,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 4.974846445404222,
+            "delta": 0.4010072721506468,
+            "new_weight": 5.375853717554869
+          },
+          {
+            "tick": 602,
+            "timestamp": 62.60060699999869,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 5.375853717554869,
+            "delta": 0.35860866506397215,
+            "new_weight": 5.734462382618841
+          },
+          {
+            "tick": 812,
+            "timestamp": 83.80081699999755,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 5.734462382618841,
+            "delta": 0.49032756951783973,
+            "new_weight": 6.224789952136681
+          },
+          {
+            "tick": 842,
+            "timestamp": 87.00084699999738,
+            "visual_node": "v:V_EDGE_4_7",
+            "action": "DOWN",
+            "previous_weight": 6.224789952136681,
+            "delta": 0.49032756951783973,
+            "new_weight": 6.715117521654521
+          }
+        ]
+      },
+      {
+        "visual_node": "v:V_EDGE_3_8",
+        "action": "DOWN",
+        "final_weight": 3.2358954465349012,
+        "updates": [
+          {
+            "tick": 222,
+            "timestamp": 23.30022700000012,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 0.0,
+            "delta": 0.6122447730112708,
+            "new_weight": 0.6122447730112708
+          },
+          {
+            "tick": 242,
+            "timestamp": 25.400247000000157,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 0.6122447730112708,
+            "delta": 0.5510202957101435,
+            "new_weight": 1.1632650687214143
+          },
+          {
+            "tick": 302,
+            "timestamp": 31.800307000000267,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 1.1632650687214143,
+            "delta": 0.34110780210627945,
+            "new_weight": 1.5043728708276938
+          },
+          {
+            "tick": 342,
+            "timestamp": 36.000347000000076,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 1.5043728708276938,
+            "delta": 0.4882458194494206,
+            "new_weight": 1.9926186902771144
+          },
+          {
+            "tick": 402,
+            "timestamp": 42.100406999999755,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 1.9926186902771144,
+            "delta": 0.4877558087275835,
+            "new_weight": 2.480374499004698
+          },
+          {
+            "tick": 522,
+            "timestamp": 54.400526999999116,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 2.480374499004698,
+            "delta": 0.4068189717470325,
+            "new_weight": 2.8871934707517304
+          },
+          {
+            "tick": 529,
+            "timestamp": 55.200530999999096,
+            "visual_node": "v:V_EDGE_3_8",
+            "action": "DOWN",
+            "previous_weight": 2.8871934707517304,
+            "delta": 0.34870197578317086,
+            "new_weight": 3.2358954465349012
+          }
+        ]
+      }
+    ],
+    "learning_rate_history": [
+      {
+        "tick": 1,
+        "timestamp": 0.400005,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 0,
+        "changed_weight_count": 0
+      },
+      {
+        "tick": 7,
+        "timestamp": 1.3000100000000003,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 0,
+        "changed_weight_count": 0
+      },
+      {
+        "tick": 32,
+        "timestamp": 3.7000369999999996,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 2,
+        "changed_weight_count": 2
+      },
+      {
+        "tick": 39,
+        "timestamp": 4.500040999999999,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 3,
+        "changed_weight_count": 3
+      },
+      {
+        "tick": 82,
+        "timestamp": 8.900086999999996,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 89,
+        "timestamp": 9.700090999999995,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 222,
+        "timestamp": 23.30022700000012,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 242,
+        "timestamp": 25.400247000000157,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 252,
+        "timestamp": 26.500257000000175,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 302,
+        "timestamp": 31.800307000000267,
+        "surprise_value": 0.5714285714285714,
+        "learning_rate": 1.857142857142857,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 342,
+        "timestamp": 36.000347000000076,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 402,
+        "timestamp": 42.100406999999755,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 412,
+        "timestamp": 43.2004169999997,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 522,
+        "timestamp": 54.400526999999116,
+        "surprise_value": 0.6666666666666667,
+        "learning_rate": 2.3333333333333335,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 529,
+        "timestamp": 55.200530999999096,
+        "surprise_value": 0.6,
+        "learning_rate": 1.9999999999999998,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 602,
+        "timestamp": 62.60060699999869,
+        "surprise_value": 0.5714285714285714,
+        "learning_rate": 1.857142857142857,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 772,
+        "timestamp": 79.70077699999777,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 812,
+        "timestamp": 83.80081699999755,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 822,
+        "timestamp": 84.90082699999749,
+        "surprise_value": 0.5714285714285714,
+        "learning_rate": 1.857142857142857,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 842,
+        "timestamp": 87.00084699999738,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1152,
+        "timestamp": 118.2011569999957,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1192,
+        "timestamp": 122.60119699999547,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 6,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 1232,
+        "timestamp": 126.80123699999524,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 6,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 1262,
+        "timestamp": 129.9012669999953,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1272,
+        "timestamp": 131.00127699999538,
+        "surprise_value": 0.5714285714285714,
+        "learning_rate": 1.857142857142857,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1342,
+        "timestamp": 138.101346999996,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 6,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 1422,
+        "timestamp": 146.2014269999967,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1442,
+        "timestamp": 148.30144699999687,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1492,
+        "timestamp": 153.4014969999973,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 4,
+        "changed_weight_count": 3
+      },
+      {
+        "tick": 1532,
+        "timestamp": 157.50153699999765,
+        "surprise_value": 0.6666666666666667,
+        "learning_rate": 2.3333333333333335,
+        "visual_node_count": 6,
+        "changed_weight_count": 5
+      },
+      {
+        "tick": 1582,
+        "timestamp": 162.6015869999981,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1622,
+        "timestamp": 166.70162699999844,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 4,
+        "changed_weight_count": 3
+      },
+      {
+        "tick": 1882,
+        "timestamp": 192.80188700000073,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1922,
+        "timestamp": 196.90192700000108,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      },
+      {
+        "tick": 1962,
+        "timestamp": 201.00196700000143,
+        "surprise_value": 1.0,
+        "learning_rate": 3.0,
+        "visual_node_count": 5,
+        "changed_weight_count": 4
+      }
+    ],
+    "direction_choice_history": [
+      {
+        "tick": 1,
+        "timestamp": 0.250002,
+        "chosen_action": "UP",
+        "mode": "ZERO_WEIGHT_RANDOM",
+        "scores": {
+          "UP": 0,
+          "DOWN": 0,
+          "LEFT": 0,
+          "RIGHT": 0
+        },
+        "visual_node_count": 0
+      },
+      {
+        "tick": 7,
+        "timestamp": 0.9299999999999999,
+        "chosen_action": "DOWN",
+        "mode": "ZERO_WEIGHT_RANDOM",
+        "scores": {
+          "UP": 0,
+          "DOWN": 0,
+          "LEFT": 0,
+          "RIGHT": 0
+        },
+        "visual_node_count": 0
+      },
+      {
+        "tick": 32,
+        "timestamp": 3.5500339999999992,
+        "chosen_action": "DOWN",
+        "mode": "ZERO_WEIGHT_RANDOM",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 2
+      },
+      {
+        "tick": 39,
+        "timestamp": 4.350039999999998,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 2.849998575000712,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 3
+      },
+      {
+        "tick": 82,
+        "timestamp": 8.750083999999996,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 2.534481651902995,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 89,
+        "timestamp": 9.550089999999996,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 5.030481152703095,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 152,
+        "timestamp": 15.950153999999992,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 6.020177994500015,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 162,
+        "timestamp": 17.05016400000001,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 6.020177994500015,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 222,
+        "timestamp": 23.150224000000115,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 6.020177994500015,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 242,
+        "timestamp": 25.25024400000015,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 8.651790355907092,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 252,
+        "timestamp": 26.35025400000017,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 10.358940378366697,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 259,
+        "timestamp": 27.15026000000018,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 11.430368738483358,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 272,
+        "timestamp": 28.550274000000208,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 11.430368738483358,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 302,
+        "timestamp": 31.65030400000026,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 12.086736329889803,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 309,
+        "timestamp": 32.45031000000027,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 12.971055774177021,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 342,
+        "timestamp": 35.85034400000009,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 11.983950468856097,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 402,
+        "timestamp": 41.95040399999977,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 13.289221062565082,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 412,
+        "timestamp": 43.05041399999972,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 14.653017702712212,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 419,
+        "timestamp": 43.85041999999969,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 15.161180861862588,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 522,
+        "timestamp": 54.25052399999913,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 16.251070928362406,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 529,
+        "timestamp": 55.0505299999991,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.214825399796503,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 602,
+        "timestamp": 62.450603999998705,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 21.37196436873927,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 772,
+        "timestamp": 79.55077399999779,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.9303065920537,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 812,
+        "timestamp": 83.65081399999757,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 19.26562226313787,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 822,
+        "timestamp": 84.75082399999751,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 23.391978856150168,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 842,
+        "timestamp": 86.8508439999974,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 19.54707348219286,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 849,
+        "timestamp": 87.65084999999736,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 20.699382099955244,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 1152,
+        "timestamp": 118.05115399999572,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 17.8481635519332,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 1159,
+        "timestamp": 118.85115999999569,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.436502349406837,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 1172,
+        "timestamp": 120.2511739999956,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.436502349406837,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1182,
+        "timestamp": 121.35118399999554,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 17.824257576395567,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1192,
+        "timestamp": 122.45119399999548,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 17.824257576395567,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 1202,
+        "timestamp": 123.55120399999542,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 17.422405983962165,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 1232,
+        "timestamp": 126.65123399999526,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 17.323500448592785,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1262,
+        "timestamp": 129.7512639999953,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.752310252838935,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1272,
+        "timestamp": 130.85127399999539,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 22.074018191705665,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 8
+      },
+      {
+        "tick": 1342,
+        "timestamp": 137.951343999996,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 22.81901708171474,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1422,
+        "timestamp": 146.0514239999967,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 20.48007364595666,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1442,
+        "timestamp": 148.15144399999687,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.823457474175687,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 1492,
+        "timestamp": 153.2514939999973,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 19.291938193871125,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 5
+      },
+      {
+        "tick": 1532,
+        "timestamp": 157.35153399999766,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 21.012557367506606,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 7
+      },
+      {
+        "tick": 1582,
+        "timestamp": 162.4515839999981,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 20.809855274388227,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 1622,
+        "timestamp": 166.55162399999844,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 18.98188534682599,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 1882,
+        "timestamp": 192.65188400000073,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 20.022127279330114,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 1922,
+        "timestamp": 196.75192400000108,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 19.418288343088285,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      },
+      {
+        "tick": 1962,
+        "timestamp": 200.85196400000143,
+        "chosen_action": "DOWN",
+        "mode": "WEIGHTED_ARGMAX",
+        "scores": {
+          "UP": 0.0,
+          "DOWN": 19.67616561870035,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "visual_node_count": 6
+      }
+    ]
+  },
+  "shadow": {
+    "snapshot_count": 2000,
+    "snapshot_at_decision_count": 46,
+    "decision_count": 46,
+    "action_command_count": 0,
+    "world_update_count": 0,
+    "records": [
+      {
+        "tick": 1,
+        "timestamp": 0.250002,
+        "snapshot_timestamp": 0.1,
+        "edges": [
+          "v:V_EDGE_5_5"
+        ],
+        "visual_activations": {},
+        "surprise_value": 1.0,
+        "learning_suggested_action": "UP",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 7,
+        "timestamp": 0.9299999999999999,
+        "snapshot_timestamp": 0.500006,
+        "edges": [
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {},
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 32,
+        "timestamp": 3.5500339999999992,
+        "snapshot_timestamp": 3.3500309999999995,
+        "edges": [
+          "v:V_EDGE_5_6",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 39,
+        "timestamp": 4.350039999999998,
+        "snapshot_timestamp": 3.8000379999999994,
+        "edges": [
+          "v:V_EDGE_5_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_6": 0.9,
+          "v:V_EDGE_5_7": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 82,
+        "timestamp": 8.750083999999996,
+        "snapshot_timestamp": 8.550080999999997,
+        "edges": [
+          "v:V_EDGE_4_8",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_4_9",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_5_9"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 1.0,
+          "v:V_EDGE_5_8": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_4_8": 1.0,
+          "v:V_EDGE_4_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 89,
+        "timestamp": 9.550089999999996,
+        "snapshot_timestamp": 9.000087999999996,
+        "edges": [
+          "v:V_EDGE_4_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 0.9,
+          "v:V_EDGE_4_7": 0.63,
+          "v:V_EDGE_4_8": 0.63,
+          "v:V_EDGE_4_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 152,
+        "timestamp": 15.950153999999992,
+        "snapshot_timestamp": 15.750150999999994,
+        "edges": [
+          "v:V_EDGE_3_9",
+          "v:V_EDGE_3_8",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 0.9,
+          "v:V_EDGE_4_9": 0.7875,
+          "v:V_EDGE_3_8": 1.0,
+          "v:V_EDGE_3_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 162,
+        "timestamp": 17.05016400000001,
+        "snapshot_timestamp": 16.850161000000003,
+        "edges": [
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 0.9,
+          "v:V_EDGE_4_9": 0.7875,
+          "v:V_EDGE_3_8": 1.0,
+          "v:V_EDGE_3_9": 1.0,
+          "v:V_EDGE_2_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 222,
+        "timestamp": 23.150224000000115,
+        "snapshot_timestamp": 22.95022100000011,
+        "edges": [
+          "v:V_EDGE_3_8",
+          "v:V_EDGE_2_8",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 0.9,
+          "v:V_EDGE_4_9": 0.7875,
+          "v:V_EDGE_3_8": 1.0,
+          "v:V_EDGE_3_9": 1.0,
+          "v:V_EDGE_2_8": 1.0,
+          "v:V_EDGE_2_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 242,
+        "timestamp": 25.25024400000015,
+        "snapshot_timestamp": 25.050241000000145,
+        "edges": [
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_5_9": 0.7522388059701492,
+          "v:V_EDGE_3_8": 0.9,
+          "v:V_EDGE_2_8": 1.0,
+          "v:V_EDGE_2_9": 1.0,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_4_7": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 252,
+        "timestamp": 26.35025400000017,
+        "snapshot_timestamp": 26.150251000000164,
+        "edges": [
+          "v:V_EDGE_2_8",
+          "v:V_EDGE_2_7",
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_8": 1.0,
+          "v:V_EDGE_2_9": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_2_8": 1.0,
+          "v:V_EDGE_2_7": 1.0,
+          "v:V_EDGE_3_7": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 259,
+        "timestamp": 27.15026000000018,
+        "snapshot_timestamp": 26.600258000000178,
+        "edges": [
+          "v:V_EDGE_2_9",
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_2_9": 1.0,
+          "v:V_EDGE_3_8": 0.9
+        },
+        "surprise_value": 0.7142857142857143,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 272,
+        "timestamp": 28.550274000000208,
+        "snapshot_timestamp": 28.350271000000202,
+        "edges": [
+          "v:V_EDGE_3_9",
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_2_9": 1.0,
+          "v:V_EDGE_3_8": 0.9,
+          "v:V_EDGE_3_9": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 302,
+        "timestamp": 31.65030400000026,
+        "snapshot_timestamp": 31.450301000000255,
+        "edges": [
+          "v:V_EDGE_4_8",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_8": 0.9,
+          "v:V_EDGE_3_9": 0.82125,
+          "v:V_EDGE_2_9": 0.675,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_4_8": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 309,
+        "timestamp": 32.45031000000027,
+        "snapshot_timestamp": 31.90030800000027,
+        "edges": [
+          "v:V_EDGE_4_9",
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_8": 0.9,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_4_9": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 342,
+        "timestamp": 35.85034400000009,
+        "snapshot_timestamp": 35.650341000000104,
+        "edges": [
+          "v:V_EDGE_4_7",
+          "v:V_EDGE_4_6",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_8": 0.7232142857142858,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_2_7": 1.0,
+          "v:V_EDGE_4_6": 1.0,
+          "v:V_EDGE_3_9": 0.6669642857142858
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 402,
+        "timestamp": 41.95040399999977,
+        "snapshot_timestamp": 41.75040099999978,
+        "edges": [
+          "v:V_EDGE_2_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_3_9": 0.7278260869565217,
+          "v:V_EDGE_2_7": 1.0,
+          "v:V_EDGE_2_8": 1.0,
+          "v:V_EDGE_3_8": 0.7043478260869566
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 412,
+        "timestamp": 43.05041399999972,
+        "snapshot_timestamp": 42.85041099999973,
+        "edges": [
+          "v:V_EDGE_1_8",
+          "v:V_EDGE_1_7",
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_3_9": 0.7278260869565217,
+          "v:V_EDGE_3_8": 0.7043478260869566,
+          "v:V_EDGE_2_8": 1.0,
+          "v:V_EDGE_1_7": 1.0,
+          "v:V_EDGE_1_8": 1.0,
+          "v:V_EDGE_1_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 419,
+        "timestamp": 43.85041999999969,
+        "snapshot_timestamp": 43.300417999999695,
+        "edges": [
+          "v:V_EDGE_1_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_1_9": 1.0,
+          "v:V_EDGE_3_9": 0.7278260869565217,
+          "v:V_EDGE_3_8": 0.7043478260869566
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 522,
+        "timestamp": 54.25052399999913,
+        "snapshot_timestamp": 54.050520999999144,
+        "edges": [
+          "v:V_EDGE_5_8",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_3_9": 0.8060869565217392,
+          "v:V_EDGE_3_8": 0.782608695652174,
+          "v:V_EDGE_4_8": 1.0,
+          "v:V_EDGE_5_8": 1.0
+        },
+        "surprise_value": 0.6666666666666667,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 529,
+        "timestamp": 55.0505299999991,
+        "snapshot_timestamp": 54.50052799999911,
+        "edges": [
+          "v:V_EDGE_5_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_3_9": 0.8060869565217392,
+          "v:V_EDGE_3_8": 0.782608695652174,
+          "v:V_EDGE_5_9": 1.0
+        },
+        "surprise_value": 0.6,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 602,
+        "timestamp": 62.450603999998705,
+        "snapshot_timestamp": 62.25060099999872,
+        "edges": [
+          "v:V_EDGE_3_7",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_4_7": 0.9,
+          "v:V_EDGE_3_9": 0.8843478260869565,
+          "v:V_EDGE_3_8": 1.0,
+          "v:V_EDGE_4_9": 0.8765217391304349,
+          "v:V_EDGE_3_7": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 772,
+        "timestamp": 79.55077399999779,
+        "snapshot_timestamp": 79.3507709999978,
+        "edges": [
+          "v:V_EDGE_4_6",
+          "v:V_EDGE_3_6",
+          "v:V_EDGE_4_5",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7288343558282209,
+          "v:V_EDGE_4_6": 1.0,
+          "v:V_EDGE_4_7": 1.0,
+          "v:V_EDGE_3_6": 1.0,
+          "v:V_EDGE_4_5": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 812,
+        "timestamp": 83.65081399999757,
+        "snapshot_timestamp": 83.45081099999759,
+        "edges": [
+          "v:V_EDGE_3_6",
+          "v:V_EDGE_2_6",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_3_6": 1.0,
+          "v:V_EDGE_4_5": 1.0,
+          "v:V_EDGE_4_6": 1.0,
+          "v:V_EDGE_2_6": 1.0,
+          "v:V_EDGE_4_7": 0.7619631901840491
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 822,
+        "timestamp": 84.75082399999751,
+        "snapshot_timestamp": 84.55082099999753,
+        "edges": [
+          "v:V_EDGE_2_7",
+          "v:V_EDGE_1_7",
+          "v:V_EDGE_2_6",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_7": 0.7619631901840491,
+          "v:V_EDGE_3_7": 1.0,
+          "v:V_EDGE_4_9": 0.7288343558282209,
+          "v:V_EDGE_1_7": 1.0,
+          "v:V_EDGE_2_6": 1.0,
+          "v:V_EDGE_2_7": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 842,
+        "timestamp": 86.8508439999974,
+        "snapshot_timestamp": 86.65084099999741,
+        "edges": [
+          "v:V_EDGE_0_8",
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_7": 0.7619631901840491,
+          "v:V_EDGE_1_7": 1.0,
+          "v:V_EDGE_1_8": 1.0,
+          "v:V_EDGE_0_8": 1.0,
+          "v:V_EDGE_0_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 849,
+        "timestamp": 87.65084999999736,
+        "snapshot_timestamp": 87.10084799999737,
+        "edges": [
+          "v:V_EDGE_0_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_7": 0.7619631901840491,
+          "v:V_EDGE_0_9": 1.0,
+          "v:V_EDGE_4_9": 0.7288343558282209
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 1152,
+        "timestamp": 118.05115399999572,
+        "snapshot_timestamp": 117.85115099999574,
+        "edges": [
+          "v:V_EDGE_6_8",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_6_7",
+          "v:V_EDGE_6_9"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_3_8": 0.7032786885245902,
+          "v:V_EDGE_5_8": 1.0,
+          "v:V_EDGE_6_7": 1.0,
+          "v:V_EDGE_6_8": 1.0,
+          "v:V_EDGE_6_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 1159,
+        "timestamp": 118.85115999999569,
+        "snapshot_timestamp": 118.3011579999957,
+        "edges": [
+          "v:V_EDGE_6_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_6_9": 1.0,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_3_8": 0.7032786885245902
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 1172,
+        "timestamp": 120.2511739999956,
+        "snapshot_timestamp": 120.05117099999562,
+        "edges": [
+          "v:V_EDGE_7_9",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_6_9": 1.0,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_3_8": 0.7032786885245902,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_7_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 1182,
+        "timestamp": 121.35118399999554,
+        "snapshot_timestamp": 121.15118099999556,
+        "edges": [
+          "v:V_EDGE_8_9",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_7_9": 1.0,
+          "v:V_EDGE_8_9": 1.0,
+          "v:V_EDGE_3_8": 0.7032786885245902
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 1192,
+        "timestamp": 122.45119399999548,
+        "snapshot_timestamp": 122.2511909999955,
+        "edges": [
+          "v:V_EDGE_8_8",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_8_9": 1.0,
+          "v:V_EDGE_3_8": 0.7032786885245902,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_8_8": 1.0,
+          "v:V_EDGE_7_9": 0.8181818181818181
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 1202,
+        "timestamp": 123.55120399999542,
+        "snapshot_timestamp": 123.35120099999544,
+        "edges": [
+          "v:V_EDGE_9_9",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_8_8",
+          "v:V_EDGE_9_8"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_8_9": 1.0,
+          "v:V_EDGE_8_8": 1.0,
+          "v:V_EDGE_9_8": 1.0,
+          "v:V_EDGE_9_9": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 1232,
+        "timestamp": 126.65123399999526,
+        "snapshot_timestamp": 126.45123099999527,
+        "edges": [
+          "v:V_EDGE_9_8",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_8_8": 0.8181818181818181,
+          "v:V_EDGE_9_8": 1.0,
+          "v:V_EDGE_9_9": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 1262,
+        "timestamp": 129.7512639999953,
+        "snapshot_timestamp": 129.55126099999526,
+        "edges": [
+          "v:V_EDGE_9_7",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_8_7"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_9_8": 1.0,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_8_7": 1.0,
+          "v:V_EDGE_9_7": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 1272,
+        "timestamp": 130.85127399999539,
+        "snapshot_timestamp": 130.65127099999535,
+        "edges": [
+          "v:V_EDGE_8_8",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_8_7",
+          "v:V_EDGE_9_7"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_9_8": 1.0,
+          "v:V_EDGE_4_9": 0.7967213114754098,
+          "v:V_EDGE_8_7": 1.0,
+          "v:V_EDGE_8_8": 1.0,
+          "v:V_EDGE_9_7": 1.0
+        },
+        "surprise_value": 0.5714285714285714,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 1342,
+        "timestamp": 137.951343999996,
+        "snapshot_timestamp": 137.75134099999596,
+        "edges": [
+          "v:V_EDGE_8_7",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_8_7": 1.0,
+          "v:V_EDGE_8_8": 1.0,
+          "v:V_EDGE_9_7": 0.7999999999999999,
+          "v:V_EDGE_3_9": 0.9,
+          "v:V_EDGE_4_9": 0.7967213114754098
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 1422,
+        "timestamp": 146.0514239999967,
+        "snapshot_timestamp": 145.85142099999666,
+        "edges": [
+          "v:V_EDGE_8_6",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_9_6"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_3_9": 0.675,
+          "v:V_EDGE_4_9": 0.6075,
+          "v:V_EDGE_8_7": 1.0,
+          "v:V_EDGE_8_6": 1.0,
+          "v:V_EDGE_9_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 1442,
+        "timestamp": 148.15144399999687,
+        "snapshot_timestamp": 147.95144099999683,
+        "edges": [
+          "v:V_EDGE_9_6",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_8"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_3_9": 0.6238636363636364,
+          "v:V_EDGE_8_6": 0.7285714285714286,
+          "v:V_EDGE_9_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 1492,
+        "timestamp": 153.2514939999973,
+        "snapshot_timestamp": 153.05149099999727,
+        "edges": [
+          "v:V_EDGE_7_8",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_7"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 1.0,
+          "v:V_EDGE_3_9": 0.5245222929936306,
+          "v:V_EDGE_8_8": 1.0,
+          "v:V_EDGE_7_7": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      },
+      {
+        "tick": 1532,
+        "timestamp": 157.35153399999766,
+        "snapshot_timestamp": 157.15153099999762,
+        "edges": [
+          "v:V_EDGE_5_7",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_6_7"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_3_9": 0.5195583596214511,
+          "v:V_EDGE_5_8": 1.0,
+          "v:V_EDGE_5_7": 1.0,
+          "v:V_EDGE_6_7": 1.0,
+          "v:V_EDGE_6_8": 0.5727272727272728
+        },
+        "surprise_value": 0.6666666666666667,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "LEFT"
+      },
+      {
+        "tick": 1582,
+        "timestamp": 162.4515839999981,
+        "snapshot_timestamp": 162.25158099999805,
+        "edges": [
+          "v:V_EDGE_7_7",
+          "v:V_EDGE_6_7",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_7_6"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_3_9": 0.5036697247706422,
+          "v:V_EDGE_7_7": 1.0,
+          "v:V_EDGE_6_7": 1.0,
+          "v:V_EDGE_7_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 1622,
+        "timestamp": 166.55162399999844,
+        "snapshot_timestamp": 166.3516209999984,
+        "edges": [
+          "v:V_EDGE_6_7",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_6_6"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_6_7": 1.0,
+          "v:V_EDGE_7_6": 1.0,
+          "v:V_EDGE_7_7": 1.0,
+          "v:V_EDGE_6_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 1882,
+        "timestamp": 192.65188400000073,
+        "snapshot_timestamp": 192.4518810000007,
+        "edges": [
+          "v:V_EDGE_7_6",
+          "v:V_EDGE_6_6",
+          "v:V_EDGE_5_4"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_7_6": 1.0,
+          "v:V_EDGE_7_7": 0.8121951219512196,
+          "v:V_EDGE_6_7": 0.6567567567567567,
+          "v:V_EDGE_6_6": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "DOWN"
+      },
+      {
+        "tick": 1922,
+        "timestamp": 196.75192400000108,
+        "snapshot_timestamp": 196.55192100000104,
+        "edges": [
+          "v:V_EDGE_6_6",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_6_5"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_6_6": 1.0,
+          "v:V_EDGE_7_6": 0.50625,
+          "v:V_EDGE_7_7": 0.5203125000000001,
+          "v:V_EDGE_6_5": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "RIGHT"
+      },
+      {
+        "tick": 1962,
+        "timestamp": 200.85196400000143,
+        "snapshot_timestamp": 200.6519610000014,
+        "edges": [
+          "v:V_EDGE_6_5",
+          "v:V_EDGE_5_4",
+          "v:V_EDGE_6_4",
+          "v:V_EDGE_7_5"
+        ],
+        "visual_activations": {
+          "v:V_EDGE_5_4": 1.0,
+          "v:V_EDGE_7_8": 0.9,
+          "v:V_EDGE_6_5": 1.0,
+          "v:V_EDGE_6_6": 1.0,
+          "v:V_EDGE_6_4": 1.0,
+          "v:V_EDGE_7_5": 1.0
+        },
+        "surprise_value": 1.0,
+        "learning_suggested_action": "DOWN",
+        "zero_weight_scores": {
+          "UP": 0.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        },
+        "shadow_action": "UP"
+      }
+    ]
+  },
+  "bus": {
+    "events": 14899,
+    "world_ticks_seeded": 1,
+    "world_ticks_processed": 2000,
+    "done_counts": {
+      "Retina": 2000,
+      "Spine": 2327,
+      "Glia": 2035,
+      "Hippocampus": 2035,
+      "Workspace": 6000,
+      "World": 4491,
+      "ShadowAgent": 2046
+    },
+    "topic_counts": {
+      "hippocampus.context": 2000,
+      "hippocampus.danger_signal": 46,
+      "proprio.output": 2000,
+      "retina.flash_signal": 35,
+      "retina.output": 2000,
+      "spine.action_command": 46,
+      "spine.action_dispatch": 46,
+      "spine.activation": 2035,
+      "spine.shadow_decision": 46,
+      "workspace.log": 2000,
+      "world.action_done": 200,
+      "world.random_decision": 200,
+      "world.sample": 1999,
+      "world.tick": 2000,
+      "world.update": 246
+    },
+    "max_queue_backlog": 11,
+    "empty_queue_exits": 0,
+    "no_progress_cycles": 0,
+    "fallback_trigger_count": 0,
+    "current_simulation_time": 204.72999999999263
+  },
+  "memory_current_bytes": 16153480,
+  "memory_peak_bytes": 16179300,
+  "memory_peak_mib": 15.429783
+}

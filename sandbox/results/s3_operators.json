@@ -1,0 +1,225 @@
+{
+  "stage": "S3",
+  "world_ticks": 400,
+  "edge_threshold": 1.0,
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "bus": {
+        "events": 3408,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Retina": 400,
+          "Workspace": 1901,
+          "Hippocampus": 406,
+          "Spine": 406,
+          "Glia": 701
+        },
+        "topic_counts": {
+          "glia.modulation": 701,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 295,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 720,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 350.62,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "candidate_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "edge_threshold": 1.0,
+        "surprise_trigger_rate": 0.7375,
+        "valid_prediction_count": 400,
+        "valid_surprise_count": 295,
+        "valid_surprise_rate": 0.7375,
+        "valid_dt_distribution": {
+          "n": 400,
+          "mean": 0.05005,
+          "p50": 0.05,
+          "p90": 0.05,
+          "p99": 0.05,
+          "max": 0.07
+        },
+        "valid_surprise_value_distribution": {
+          "n": 400,
+          "mean": 0.882083,
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "stale_surprise_amplification": 1.0,
+        "no_retrieval_count": 0,
+        "stale_high_surprise_count": 0,
+        "situation_counts": {
+          "ROUTINE": 15,
+          "SURPRISED": 295,
+          "FUSED": 90
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.0375,
+          "SURPRISED": 0.7375,
+          "FUSED": 0.225
+        },
+        "broadcast_count": 295,
+        "broadcast_focus_entropy": 4.653062,
+        "dt_distribution": {
+          "n": 400,
+          "mean": 0.05005,
+          "p50": 0.05,
+          "p90": 0.05,
+          "p99": 0.05,
+          "max": 0.07
+        },
+        "dt_within_0_2_rate": 1.0,
+        "stale_prediction_count": 0,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 9
+        }
+      },
+      "memory_current_bytes": 1840863,
+      "memory_peak_bytes": 2099896,
+      "memory_peak_mib": 2.002617
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "bus": {
+        "events": 2898,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Retina": 400,
+          "Workspace": 1646,
+          "Hippocampus": 406,
+          "Spine": 406,
+          "Glia": 446
+        },
+        "topic_counts": {
+          "glia.modulation": 446,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 3,
+          "proprio.output": 400,
+          "retina.flash_signal": 3,
+          "retina.output": 400,
+          "spine.activation": 406,
+          "workspace.log": 400,
+          "workspace.modulation_request": 40,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 591,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 223.12,
+        "warnings": {
+          "STALE_PREDICTION": 34
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "candidate_count_distribution": {
+          "n": 400,
+          "mean": 2.2625,
+          "p50": 2.0,
+          "p90": 3.0,
+          "p99": 3.0,
+          "max": 4.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 0
+      },
+      "workspace": {
+        "log_count": 400,
+        "edge_threshold": 1.0,
+        "surprise_trigger_rate": 0.1,
+        "valid_prediction_count": 326,
+        "valid_surprise_count": 0,
+        "valid_surprise_rate": 0.0,
+        "valid_dt_distribution": {
+          "n": 326,
+          "mean": 0.187423,
+          "p50": 0.2,
+          "p90": 0.2,
+          "p99": 0.2,
+          "max": 0.2
+        },
+        "valid_surprise_value_distribution": {
+          "n": 326,
+          "mean": 0.001022,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p99": 0.0,
+          "max": 0.333333
+        },
+        "stale_surprise_amplification": null,
+        "no_retrieval_count": 40,
+        "stale_high_surprise_count": 0,
+        "situation_counts": {
+          "SURPRISED": 40,
+          "ROUTINE": 360
+        },
+        "situation_histogram": {
+          "SURPRISED": 0.1,
+          "ROUTINE": 0.9
+        },
+        "broadcast_count": 40,
+        "broadcast_focus_entropy": 1.95678,
+        "dt_distribution": {
+          "n": 360,
+          "mean": 0.365278,
+          "p50": 0.2,
+          "p90": 0.2,
+          "p99": 4.25,
+          "max": 6.25
+        },
+        "dt_within_0_2_rate": 0.905556,
+        "stale_prediction_count": 34,
+        "warnings": {
+          "STALE_PREDICTION": 34
+        }
+      },
+      "memory_current_bytes": 1697975,
+      "memory_peak_bytes": 1872280,
+      "memory_peak_mib": 1.785545
+    }
+  }
+}

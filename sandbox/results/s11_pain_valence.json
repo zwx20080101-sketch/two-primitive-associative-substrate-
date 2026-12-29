@@ -1,0 +1,1957 @@
+{
+  "stage": "S11",
+  "status": "HALT",
+  "halt": {
+    "code": "INSUFFICIENT_DANGER_SAMPLES",
+    "message": "phase1=18, phase2=26, minimum=30"
+  },
+  "fail": null,
+  "method": {
+    "formal_seed": 20261103,
+    "formal_ticks": 2000,
+    "formal_shift_tick": 1000,
+    "phase1_hazard_rows": [
+      9
+    ],
+    "phase2_hazard_rows": [
+      0,
+      1,
+      2
+    ],
+    "phase2_reset_position": [
+      5,
+      7
+    ],
+    "pain_threshold": 0.1,
+    "phase1_pain_formula": "(y / 9.0) ** 2",
+    "phase2_pain_formula": "(1.0 - y / 9.0) ** 2",
+    "minimum_danger_per_phase": 30
+  },
+  "pain_scan": {
+    "completed": true,
+    "halt": null,
+    "seed": 20261105,
+    "world_ticks": 200,
+    "shift_tick": 100,
+    "pain_threshold": 0.1,
+    "pain": {
+      "all_moves_abs_delta_pain": {
+        "n": 32,
+        "mean": 0.066744,
+        "p50": 0.012346,
+        "p90": 0.185185,
+        "p99": 0.209877,
+        "max": 0.209877,
+        "min": 0.0
+      },
+      "danger_moves_abs_delta_pain": {
+        "n": 16,
+        "mean": 0.070988,
+        "p50": 0.0,
+        "p90": 0.209877,
+        "p99": 0.209877,
+        "max": 0.209877,
+        "min": 0.0
+      },
+      "all_moves_signed_delta_pain": {
+        "n": 32,
+        "mean": -0.038966,
+        "p50": 0.0,
+        "p90": 0.012346,
+        "p99": 0.209877,
+        "max": 0.209877
+      },
+      "danger_moves_signed_delta_pain": {
+        "n": 16,
+        "mean": -0.04784,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p99": 0.185185,
+        "max": 0.185185
+      },
+      "all_move_count": 32,
+      "danger_move_count": 16
+    },
+    "phase_reset_records": [
+      {
+        "phase": 2,
+        "previous_position": [
+          9,
+          9
+        ],
+        "position": [
+          5,
+          7
+        ],
+        "hazard_rows": [
+          0,
+          1,
+          2
+        ],
+        "pain": 0.04938271604938271
+      }
+    ],
+    "bus": {
+      "events": 1715,
+      "world_ticks_seeded": 1,
+      "world_ticks_processed": 200,
+      "done_counts": {
+        "Retina": 200,
+        "Spine": 238,
+        "Glia": 204,
+        "Hippocampus": 204,
+        "Workspace": 600,
+        "World": 473
+      },
+      "topic_counts": {
+        "hippocampus.context": 200,
+        "hippocampus.danger_signal": 17,
+        "hippocampus.surprise": 200,
+        "proprio.output": 200,
+        "retina.flash_signal": 4,
+        "retina.output": 200,
+        "spine.action_command": 17,
+        "spine.action_dispatch": 17,
+        "spine.activation": 204,
+        "workspace.log": 200,
+        "world.random_decision": 20,
+        "world.sample": 199,
+        "world.tick": 200,
+        "world.update": 37
+      },
+      "max_queue_backlog": 15,
+      "empty_queue_exits": 0,
+      "no_progress_cycles": 0,
+      "fallback_trigger_count": 0,
+      "current_simulation_time": 21.830000000000044
+    },
+    "memory_peak_mib": 1.943506
+  },
+  "formal_run": {
+    "halt": null,
+    "sample_counts": {
+      "phase1_danger_decisions": 18,
+      "phase2_danger_decisions": 26
+    },
+    "preferences": {
+      "phase1_end": {
+        "tick_range": [
+          801,
+          1000
+        ],
+        "decision_count": 3,
+        "counts": {
+          "UP": 3,
+          "DOWN": 0,
+          "LEFT": 0,
+          "RIGHT": 0
+        },
+        "proportions": {
+          "UP": 1.0,
+          "DOWN": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        }
+      },
+      "phase2_early": {
+        "tick_range": [
+          1001,
+          1200
+        ],
+        "decision_count": 10,
+        "counts": {
+          "UP": 3,
+          "DOWN": 7,
+          "LEFT": 0,
+          "RIGHT": 0
+        },
+        "proportions": {
+          "UP": 0.3,
+          "DOWN": 0.7,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        }
+      },
+      "phase2_late": {
+        "tick_range": [
+          1801,
+          2000
+        ],
+        "decision_count": 5,
+        "counts": {
+          "UP": 0,
+          "DOWN": 5,
+          "LEFT": 0,
+          "RIGHT": 0
+        },
+        "proportions": {
+          "UP": 0.0,
+          "DOWN": 1.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0
+        }
+      }
+    },
+    "pain_dopamine": {
+      "resolved_count": 36,
+      "positive_count": 3,
+      "negative_count": 33,
+      "positive_rate": 0.08333333333333333,
+      "delta_pain": {
+        "n": 36,
+        "mean": 0.036008,
+        "p50": 0.037037,
+        "p90": 0.08642,
+        "p99": 0.135802,
+        "max": 0.135802
+      },
+      "by_action": {
+        "UP": {
+          "resolved_count": 17,
+          "positive_count": 1,
+          "positive_rate": 0.058823529411764705
+        },
+        "DOWN": {
+          "resolved_count": 18,
+          "positive_count": 2,
+          "positive_rate": 0.1111111111111111
+        },
+        "LEFT": {
+          "resolved_count": 1,
+          "positive_count": 0,
+          "positive_rate": 0.0
+        },
+        "RIGHT": {
+          "resolved_count": 0,
+          "positive_count": 0,
+          "positive_rate": null
+        }
+      },
+      "events": [
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.308641975308642,
+          "pain_after": 0.19753086419753085,
+          "delta_pain": 0.11111111111111116,
+          "dopamine": 1.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_5_5",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 0.400005,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 7,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.19753086419753085,
+          "pain_after": 0.1111111111111111,
+          "delta_pain": 0.08641975308641975,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_5_4",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 1.3000100000000003,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 12,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.012345679012345678,
+          "delta_pain": 0.037037037037037035,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_5_2",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 1.7000170000000001,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 19,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.012345679012345678,
+          "delta_pain": 0.037037037037037035,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_5_1",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 2.5000210000000003,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 42,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.1111111111111111,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172839,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_5_3",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 4.900046999999999,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 82,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.1111111111111111,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172839,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_4_3",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 9.000086999999997,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 89,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.012345679012345678,
+          "pain_after": 0.0,
+          "delta_pain": 0.012345679012345678,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_4_2",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 9.800090999999997,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 152,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.1111111111111111,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172839,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_3_3",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 16.200157,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 159,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.012345679012345678,
+          "delta_pain": 0.037037037037037035,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_3_2",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 17.00016100000001,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 172,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.012345679012345678,
+          "pain_after": 0.0,
+          "delta_pain": 0.012345679012345678,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_3_1",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 18.40017700000004,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 422,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.012345679012345678,
+          "pain_after": 0.0,
+          "delta_pain": 0.012345679012345678,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_1",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 43.70042699999964,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 682,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.012345679012345678,
+          "delta_pain": 0.037037037037037035,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_2",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 69.90068699999824,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 902,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.012345679012345678,
+          "pain_after": 0.0,
+          "delta_pain": 0.012345679012345678,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_1",
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 92.10090699999705,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 962,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.012345679012345678,
+          "delta_pain": 0.037037037037037035,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_0_2",
+            "v:V_EDGE_0_9",
+            "v:V_EDGE_1_9",
+            "v:V_EDGE_2_9",
+            "v:V_EDGE_9_9"
+          ],
+          "action_done_timestamp": 98.20096699999672,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1001,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.11111111111111113,
+          "delta_pain": -0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_5_5",
+            "v:V_EDGE_5_6",
+            "v:V_EDGE_5_7",
+            "v:V_EDGE_6_0",
+            "v:V_EDGE_6_7",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 102.20100499999651,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1007,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.19753086419753085,
+          "delta_pain": -0.08641975308641972,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_5_5",
+            "v:V_EDGE_5_6",
+            "v:V_EDGE_6_6",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 103.10100999999648,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1012,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.19753086419753085,
+          "pain_after": 0.308641975308642,
+          "delta_pain": -0.11111111111111116,
+          "dopamine": 0.0,
+          "action": "UP",
+          "visual_nodes": [
+            "v:V_EDGE_6_0",
+            "v:V_EDGE_6_2",
+            "v:V_EDGE_7_5",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 103.50101699999644,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1019,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.44444444444444453,
+          "pain_after": 0.308641975308642,
+          "delta_pain": 0.13580246913580252,
+          "dopamine": 1.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_4",
+            "v:V_EDGE_7_3",
+            "v:V_EDGE_7_4",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 104.30102099999641,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1052,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.308641975308642,
+          "pain_after": 0.19753086419753085,
+          "delta_pain": 0.11111111111111116,
+          "dopamine": 1.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_8_4",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 107.70105699999621,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1059,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_8_5",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 108.50106099999618,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1072,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.01234567901234569,
+          "delta_pain": 0.03703703703703702,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2",
+            "v:V_EDGE_9_7"
+          ],
+          "action_done_timestamp": 109.90107699999609,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1102,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.01234567901234569,
+          "pain_after": 0.0,
+          "delta_pain": 0.01234567901234569,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_8_8",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 113.20110699999591,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1262,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2",
+            "v:V_EDGE_9_6"
+          ],
+          "action_done_timestamp": 129.30126699999525,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1382,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.01234567901234569,
+          "delta_pain": 0.03703703703703702,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_7_7",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 141.4013869999963,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1389,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.01234567901234569,
+          "pain_after": 0.0,
+          "delta_pain": 0.01234567901234569,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_7_8",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 142.20139099999633,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1442,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.19753086419753085,
+          "pain_after": 0.11111111111111113,
+          "delta_pain": 0.08641975308641972,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_5"
+          ],
+          "action_done_timestamp": 147.60144699999682,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1502,
+          "surprise_tick": null,
+          "surprise_before": 0.75,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.01234567901234569,
+          "delta_pain": 0.03703703703703702,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_6_7",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 153.70150699999735,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1509,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.01234567901234569,
+          "pain_after": 0.0,
+          "delta_pain": 0.01234567901234569,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_6_8",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 154.50151099999738,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1532,
+          "surprise_tick": null,
+          "surprise_before": 0.75,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.01234567901234569,
+          "delta_pain": 0.03703703703703702,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_5_6",
+            "v:V_EDGE_5_7",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_8_3"
+          ],
+          "action_done_timestamp": 156.9015369999976,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1592,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_6",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 163.00159699999813,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1672,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.0,
+          "pain_after": 0.0,
+          "delta_pain": 0.0,
+          "dopamine": 0.0,
+          "action": "LEFT",
+          "visual_nodes": [
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_7_9",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 171.20167699999882,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1882,
+          "surprise_tick": null,
+          "surprise_before": 0.5714285714285714,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_5_6",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_6_6",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 192.40188700000067,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1922,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_5_6",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 196.50192700000102,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1929,
+          "surprise_tick": null,
+          "surprise_before": 0.5714285714285714,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.11111111111111113,
+          "pain_after": 0.04938271604938271,
+          "delta_pain": 0.06172839506172842,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_5_7",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 197.30193100000105,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1942,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.04938271604938271,
+          "pain_after": 0.01234567901234569,
+          "delta_pain": 0.03703703703703702,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_4_7",
+            "v:V_EDGE_4_8",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0"
+          ],
+          "action_done_timestamp": 198.70194700000118,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        },
+        {
+          "signal_type": "PAIN",
+          "action_tick": 1949,
+          "surprise_tick": null,
+          "surprise_before": 1.0,
+          "surprise_after": null,
+          "delta_s": null,
+          "pain_before": 0.01234567901234569,
+          "pain_after": 0.0,
+          "delta_pain": 0.01234567901234569,
+          "dopamine": 0.0,
+          "action": "DOWN",
+          "visual_nodes": [
+            "v:V_EDGE_4_8",
+            "v:V_EDGE_6_3",
+            "v:V_EDGE_8_3",
+            "v:V_EDGE_9_0",
+            "v:V_EDGE_9_2"
+          ],
+          "action_done_timestamp": 199.5019510000012,
+          "surprise_timestamp": null,
+          "pain_threshold": 0.1
+        }
+      ]
+    },
+    "macro_weights": {
+      "snapshots_every_200_ticks": [
+        {
+          "tick": 200,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 0.0,
+            "nonzero_edge_count": 0,
+            "mean_nonzero": 0.0,
+            "mean_all_100_visual_nodes": 0.0
+          }
+        },
+        {
+          "tick": 400,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 0.0,
+            "nonzero_edge_count": 0,
+            "mean_nonzero": 0.0,
+            "mean_all_100_visual_nodes": 0.0
+          }
+        },
+        {
+          "tick": 600,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 0.0,
+            "nonzero_edge_count": 0,
+            "mean_nonzero": 0.0,
+            "mean_all_100_visual_nodes": 0.0
+          }
+        },
+        {
+          "tick": 800,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 0.0,
+            "nonzero_edge_count": 0,
+            "mean_nonzero": 0.0,
+            "mean_all_100_visual_nodes": 0.0
+          }
+        },
+        {
+          "tick": 1000,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 0.0,
+            "nonzero_edge_count": 0,
+            "mean_nonzero": 0.0,
+            "mean_all_100_visual_nodes": 0.0
+          }
+        },
+        {
+          "tick": 1200,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 5.99999880000024,
+            "nonzero_edge_count": 8,
+            "mean_nonzero": 0.74999985000003,
+            "mean_all_100_visual_nodes": 0.0599999880000024
+          }
+        },
+        {
+          "tick": 1400,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 5.99999880000024,
+            "nonzero_edge_count": 8,
+            "mean_nonzero": 0.74999985000003,
+            "mean_all_100_visual_nodes": 0.0599999880000024
+          }
+        },
+        {
+          "tick": 1600,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 5.99999880000024,
+            "nonzero_edge_count": 8,
+            "mean_nonzero": 0.74999985000003,
+            "mean_all_100_visual_nodes": 0.0599999880000024
+          }
+        },
+        {
+          "tick": 1800,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 5.99999880000024,
+            "nonzero_edge_count": 8,
+            "mean_nonzero": 0.74999985000003,
+            "mean_all_100_visual_nodes": 0.0599999880000024
+          }
+        },
+        {
+          "tick": 2000,
+          "up": {
+            "sum": 2.99999940000012,
+            "nonzero_edge_count": 5,
+            "mean_nonzero": 0.599999880000024,
+            "mean_all_100_visual_nodes": 0.0299999940000012
+          },
+          "down": {
+            "sum": 5.99999880000024,
+            "nonzero_edge_count": 8,
+            "mean_nonzero": 0.74999985000003,
+            "mean_all_100_visual_nodes": 0.0599999880000024
+          }
+        }
+      ],
+      "phase1_end": {
+        "tick": 1000,
+        "up": {
+          "sum": 2.99999940000012,
+          "nonzero_edge_count": 5,
+          "mean_nonzero": 0.599999880000024,
+          "mean_all_100_visual_nodes": 0.0299999940000012
+        },
+        "down": {
+          "sum": 0.0,
+          "nonzero_edge_count": 0,
+          "mean_nonzero": 0.0,
+          "mean_all_100_visual_nodes": 0.0
+        }
+      },
+      "phase2_initial_1200": {
+        "tick": 1200,
+        "up": {
+          "sum": 2.99999940000012,
+          "nonzero_edge_count": 5,
+          "mean_nonzero": 0.599999880000024,
+          "mean_all_100_visual_nodes": 0.0299999940000012
+        },
+        "down": {
+          "sum": 5.99999880000024,
+          "nonzero_edge_count": 8,
+          "mean_nonzero": 0.74999985000003,
+          "mean_all_100_visual_nodes": 0.0599999880000024
+        }
+      },
+      "phase2_final_2000": {
+        "tick": 2000,
+        "up": {
+          "sum": 2.99999940000012,
+          "nonzero_edge_count": 5,
+          "mean_nonzero": 0.599999880000024,
+          "mean_all_100_visual_nodes": 0.0299999940000012
+        },
+        "down": {
+          "sum": 5.99999880000024,
+          "nonzero_edge_count": 8,
+          "mean_nonzero": 0.74999985000003,
+          "mean_all_100_visual_nodes": 0.0599999880000024
+        }
+      },
+      "phase2_down_totals_1200_to_2000": [
+        5.99999880000024,
+        5.99999880000024,
+        5.99999880000024,
+        5.99999880000024,
+        5.99999880000024
+      ],
+      "conditions": {
+        "down_total_strictly_increasing": false,
+        "down_total_exceeds_up_total": true,
+        "down_behavior_increases_from_early_to_late": true,
+        "late_down_choice_rate_above_half": true
+      },
+      "macro_shift": false,
+      "phase1_macro_polarization_established": true
+    },
+    "weights": {
+      "update_count": 15,
+      "nonzero_edge_count": 13,
+      "distribution": {
+        "n": 13,
+        "mean": 0.692308,
+        "p50": 0.6,
+        "p90": 1.2,
+        "p99": 1.2,
+        "max": 1.2
+      },
+      "pvariance": 0.046863886579887284,
+      "saturated": false,
+      "top_5_edges": [
+        {
+          "visual_node": "v:V_EDGE_9_0",
+          "action": "DOWN",
+          "final_weight": 1.199999760000048,
+          "updates": [
+            {
+              "tick": 1019,
+              "timestamp": 104.30102099999641,
+              "visual_node": "v:V_EDGE_9_0",
+              "action": "DOWN",
+              "previous_weight": 0.0,
+              "delta": 0.599999880000024,
+              "new_weight": 0.599999880000024
+            },
+            {
+              "tick": 1052,
+              "timestamp": 107.70105699999621,
+              "visual_node": "v:V_EDGE_9_0",
+              "action": "DOWN",
+              "previous_weight": 0.599999880000024,
+              "delta": 0.599999880000024,
+              "new_weight": 1.199999760000048
+            }
+          ]
+        },
+        {
+          "visual_node": "v:V_EDGE_9_2",
+          "action": "DOWN",
+          "final_weight": 1.199999760000048,
+          "updates": [
+            {
+              "tick": 1019,
+              "timestamp": 104.30102099999641,
+              "visual_node": "v:V_EDGE_9_2",
+              "action": "DOWN",
+              "previous_weight": 0.0,
+              "delta": 0.599999880000024,
+              "new_weight": 0.599999880000024
+            },
+            {
+              "tick": 1052,
+              "timestamp": 107.70105699999621,
+              "visual_node": "v:V_EDGE_9_2",
+              "action": "DOWN",
+              "previous_weight": 0.599999880000024,
+              "delta": 0.599999880000024,
+              "new_weight": 1.199999760000048
+            }
+          ]
+        },
+        {
+          "visual_node": "v:V_EDGE_0_9",
+          "action": "UP",
+          "final_weight": 0.599999880000024,
+          "updates": [
+            {
+              "tick": 1,
+              "timestamp": 0.400005,
+              "visual_node": "v:V_EDGE_0_9",
+              "action": "UP",
+              "previous_weight": 0.0,
+              "delta": 0.599999880000024,
+              "new_weight": 0.599999880000024
+            }
+          ]
+        },
+        {
+          "visual_node": "v:V_EDGE_1_9",
+          "action": "UP",
+          "final_weight": 0.599999880000024,
+          "updates": [
+            {
+              "tick": 1,
+              "timestamp": 0.400005,
+              "visual_node": "v:V_EDGE_1_9",
+              "action": "UP",
+              "previous_weight": 0.0,
+              "delta": 0.599999880000024,
+              "new_weight": 0.599999880000024
+            }
+          ]
+        },
+        {
+          "visual_node": "v:V_EDGE_2_9",
+          "action": "UP",
+          "final_weight": 0.599999880000024,
+          "updates": [
+            {
+              "tick": 1,
+              "timestamp": 0.400005,
+              "visual_node": "v:V_EDGE_2_9",
+              "action": "UP",
+              "previous_weight": 0.0,
+              "delta": 0.599999880000024,
+              "new_weight": 0.599999880000024
+            }
+          ]
+        }
+      ]
+    },
+    "action_sources": {
+      "random_move_count": 172,
+      "danger_move_count": 36,
+      "stuck_at_boundary_count": 8,
+      "stuck_at_center_count": 0
+    },
+    "position_monitor": {
+      "trace_count": 2000,
+      "unique_cells_visited": 52,
+      "every_50_ticks": [
+        {
+          "start_tick": 1,
+          "end_tick": 50,
+          "variance_x": 0,
+          "variance_y": 1.6484,
+          "last_position": [
+            5,
+            2
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 51,
+          "end_tick": 100,
+          "variance_x": 0.2356,
+          "variance_y": 1.64,
+          "last_position": [
+            4,
+            0
+          ],
+          "unique_cells": 7
+        },
+        {
+          "start_tick": 101,
+          "end_tick": 150,
+          "variance_x": 0.24,
+          "variance_y": 0.5924,
+          "last_position": [
+            4,
+            3
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 151,
+          "end_tick": 200,
+          "variance_x": 0.2756,
+          "variance_y": 1.1584,
+          "last_position": [
+            3,
+            0
+          ],
+          "unique_cells": 8
+        },
+        {
+          "start_tick": 201,
+          "end_tick": 250,
+          "variance_x": 0,
+          "variance_y": 0.56,
+          "last_position": [
+            3,
+            0
+          ],
+          "unique_cells": 3
+        },
+        {
+          "start_tick": 251,
+          "end_tick": 300,
+          "variance_x": 0.24,
+          "variance_y": 0.4196,
+          "last_position": [
+            3,
+            1
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 301,
+          "end_tick": 350,
+          "variance_x": 0.2356,
+          "variance_y": 0.2436,
+          "last_position": [
+            4,
+            0
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 351,
+          "end_tick": 400,
+          "variance_x": 0.7984,
+          "variance_y": 0.2836,
+          "last_position": [
+            2,
+            1
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 401,
+          "end_tick": 450,
+          "variance_x": 0.24,
+          "variance_y": 0.2244,
+          "last_position": [
+            2,
+            1
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 451,
+          "end_tick": 500,
+          "variance_x": 0.2864,
+          "variance_y": 0.2436,
+          "last_position": [
+            4,
+            0
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 501,
+          "end_tick": 550,
+          "variance_x": 0.2436,
+          "variance_y": 0.16,
+          "last_position": [
+            5,
+            0
+          ],
+          "unique_cells": 3
+        },
+        {
+          "start_tick": 551,
+          "end_tick": 600,
+          "variance_x": 0.2704,
+          "variance_y": 0.5876,
+          "last_position": [
+            3,
+            1
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 601,
+          "end_tick": 650,
+          "variance_x": 0.2356,
+          "variance_y": 0.56,
+          "last_position": [
+            4,
+            1
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 651,
+          "end_tick": 700,
+          "variance_x": 0.4784,
+          "variance_y": 0.2244,
+          "last_position": [
+            2,
+            1
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 701,
+          "end_tick": 750,
+          "variance_x": 0.3984,
+          "variance_y": 0.2356,
+          "last_position": [
+            4,
+            2
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 751,
+          "end_tick": 800,
+          "variance_x": 0.16,
+          "variance_y": 0.2224,
+          "last_position": [
+            4,
+            0
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 801,
+          "end_tick": 850,
+          "variance_x": 1.9936,
+          "variance_y": 0,
+          "last_position": [
+            0,
+            0
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 851,
+          "end_tick": 900,
+          "variance_x": 0.24,
+          "variance_y": 0,
+          "last_position": [
+            0,
+            0
+          ],
+          "unique_cells": 2
+        },
+        {
+          "start_tick": 901,
+          "end_tick": 950,
+          "variance_x": 0,
+          "variance_y": 0.1204,
+          "last_position": [
+            0,
+            0
+          ],
+          "unique_cells": 2
+        },
+        {
+          "start_tick": 951,
+          "end_tick": 1000,
+          "variance_x": 0,
+          "variance_y": 0.29,
+          "last_position": [
+            0,
+            2
+          ],
+          "unique_cells": 3
+        },
+        {
+          "start_tick": 1001,
+          "end_tick": 1050,
+          "variance_x": 0.2224,
+          "variance_y": 1.0656,
+          "last_position": [
+            7,
+            4
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 1051,
+          "end_tick": 1100,
+          "variance_x": 0.2756,
+          "variance_y": 3.24,
+          "last_position": [
+            8,
+            9
+          ],
+          "unique_cells": 9
+        },
+        {
+          "start_tick": 1101,
+          "end_tick": 1150,
+          "variance_x": 0.1716,
+          "variance_y": 0.2176,
+          "last_position": [
+            9,
+            8
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 1151,
+          "end_tick": 1200,
+          "variance_x": 0,
+          "variance_y": 0.24,
+          "last_position": [
+            9,
+            8
+          ],
+          "unique_cells": 2
+        },
+        {
+          "start_tick": 1201,
+          "end_tick": 1250,
+          "variance_x": 0,
+          "variance_y": 0.3796,
+          "last_position": [
+            9,
+            7
+          ],
+          "unique_cells": 3
+        },
+        {
+          "start_tick": 1251,
+          "end_tick": 1300,
+          "variance_x": 0.24,
+          "variance_y": 0.4624,
+          "last_position": [
+            9,
+            8
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 1301,
+          "end_tick": 1350,
+          "variance_x": 0.2356,
+          "variance_y": 0.5424,
+          "last_position": [
+            8,
+            6
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 1351,
+          "end_tick": 1400,
+          "variance_x": 0.4,
+          "variance_y": 0.5956,
+          "last_position": [
+            8,
+            9
+          ],
+          "unique_cells": 7
+        },
+        {
+          "start_tick": 1401,
+          "end_tick": 1450,
+          "variance_x": 0.1476,
+          "variance_y": 1.4176,
+          "last_position": [
+            9,
+            6
+          ],
+          "unique_cells": 7
+        },
+        {
+          "start_tick": 1451,
+          "end_tick": 1500,
+          "variance_x": 0.5424,
+          "variance_y": 0.2436,
+          "last_position": [
+            7,
+            7
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 1501,
+          "end_tick": 1550,
+          "variance_x": 0.2224,
+          "variance_y": 0.57,
+          "last_position": [
+            5,
+            7
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 1551,
+          "end_tick": 1600,
+          "variance_x": 0.6704,
+          "variance_y": 0.5284,
+          "last_position": [
+            7,
+            7
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 1601,
+          "end_tick": 1650,
+          "variance_x": 0.4,
+          "variance_y": 0.1476,
+          "last_position": [
+            7,
+            8
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 1651,
+          "end_tick": 1700,
+          "variance_x": 0.4916,
+          "variance_y": 0.24,
+          "last_position": [
+            5,
+            8
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 1701,
+          "end_tick": 1750,
+          "variance_x": 0.4,
+          "variance_y": 0.2436,
+          "last_position": [
+            5,
+            9
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 1751,
+          "end_tick": 1800,
+          "variance_x": 0.8564,
+          "variance_y": 0.1476,
+          "last_position": [
+            8,
+            8
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 1801,
+          "end_tick": 1850,
+          "variance_x": 0.1876,
+          "variance_y": 0.2356,
+          "last_position": [
+            7,
+            9
+          ],
+          "unique_cells": 4
+        },
+        {
+          "start_tick": 1851,
+          "end_tick": 1900,
+          "variance_x": 0.2436,
+          "variance_y": 0.5936,
+          "last_position": [
+            6,
+            6
+          ],
+          "unique_cells": 5
+        },
+        {
+          "start_tick": 1901,
+          "end_tick": 1950,
+          "variance_x": 1.0064,
+          "variance_y": 0.3284,
+          "last_position": [
+            4,
+            8
+          ],
+          "unique_cells": 6
+        },
+        {
+          "start_tick": 1951,
+          "end_tick": 2000,
+          "variance_x": 0.2704,
+          "variance_y": 0.1824,
+          "last_position": [
+            6,
+            9
+          ],
+          "unique_cells": 4
+        }
+      ],
+      "longest_same_position": {
+        "length": 43,
+        "start_tick": 909,
+        "end_tick": 951,
+        "position": [
+          0,
+          0
+        ]
+      },
+      "longest_same_row": {
+        "length": 140,
+        "start_tick": 762,
+        "end_tick": 901,
+        "row": 0
+      },
+      "warning": null,
+      "phase_reset_records": [
+        {
+          "phase": 2,
+          "previous_position": [
+            0,
+            2
+          ],
+          "position": [
+            5,
+            7
+          ],
+          "hazard_rows": [
+            0,
+            1,
+            2
+          ],
+          "pain": 0.04938271604938271
+        }
+      ]
+    },
+    "shadow": {
+      "snapshot_count": 2000,
+      "decision_count": 44,
+      "action_command_count": 0,
+      "world_update_count": 0,
+      "direction_counts": {
+        "UP": 11,
+        "DOWN": 12,
+        "LEFT": 7,
+        "RIGHT": 14
+      },
+      "uniformity": {
+        "chi2": 2.3636363636363638,
+        "df": 3,
+        "p_value": 0.5004395945593476,
+        "valid": true
+      },
+      "paired_comparison": {
+        "paired_count": 36,
+        "learning_counts": {
+          "UP": 17,
+          "DOWN": 18,
+          "LEFT": 1,
+          "RIGHT": 0
+        },
+        "shadow_counts": {
+          "UP": 11,
+          "DOWN": 8,
+          "LEFT": 4,
+          "RIGHT": 13
+        }
+      },
+      "chi_square": {
+        "chi2": 19.931868131868132,
+        "df": 3,
+        "p_value": 0.00017535132044303606,
+        "valid": true
+      }
+    },
+    "bus": {
+      "events": 16883,
+      "world_ticks_seeded": 1,
+      "world_ticks_processed": 2000,
+      "done_counts": {
+        "Retina": 2000,
+        "Spine": 4324,
+        "Glia": 2028,
+        "Hippocampus": 2028,
+        "Workspace": 6000,
+        "World": 4487,
+        "ShadowAgent": 2044
+      },
+      "topic_counts": {
+        "hippocampus.context": 2000,
+        "hippocampus.danger_signal": 44,
+        "hippocampus.surprise": 2000,
+        "proprio.output": 2000,
+        "retina.flash_signal": 28,
+        "retina.output": 2000,
+        "spine.action_command": 44,
+        "spine.action_dispatch": 44,
+        "spine.activation": 2028,
+        "spine.shadow_decision": 44,
+        "workspace.log": 2000,
+        "world.action_done": 208,
+        "world.random_decision": 200,
+        "world.sample": 1999,
+        "world.tick": 2000,
+        "world.update": 244
+      },
+      "max_queue_backlog": 15,
+      "empty_queue_exits": 0,
+      "no_progress_cycles": 0,
+      "fallback_trigger_count": 0,
+      "current_simulation_time": 204.52999999999264
+    },
+    "memory_learning_mib": 18.425507
+  },
+  "limited_conclusion": "S11 only tests single-step physical-Pain driven three-factor Hebbian plasticity; it does not establish causal reasoning."
+}

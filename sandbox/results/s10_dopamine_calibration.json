@@ -1,0 +1,76 @@
+{
+  "stage": "S10-diagnostic",
+  "seed": 20261104,
+  "world_ticks": 400,
+  "shift_tick": 200,
+  "status": "HALT",
+  "selection_rule": {
+    "raise_if_base_rate_gt": 0.9,
+    "halt_if_raised_rate_gt": 0.95
+  },
+  "base": {
+    "threshold": 0.05,
+    "resolved_count": 14,
+    "positive_count": 14,
+    "negative_count": 0,
+    "positive_rate": 1.0,
+    "by_action": {
+      "UP": {
+        "resolved_count": 1,
+        "positive_count": 1,
+        "positive_rate": 1.0
+      },
+      "DOWN": {
+        "resolved_count": 13,
+        "positive_count": 13,
+        "positive_rate": 1.0
+      },
+      "LEFT": {
+        "resolved_count": 0,
+        "positive_count": 0,
+        "positive_rate": null
+      },
+      "RIGHT": {
+        "resolved_count": 0,
+        "positive_count": 0,
+        "positive_rate": null
+      }
+    }
+  },
+  "raised": {
+    "threshold": 0.15,
+    "resolved_count": 14,
+    "positive_count": 14,
+    "negative_count": 0,
+    "positive_rate": 1.0,
+    "by_action": {
+      "UP": {
+        "resolved_count": 1,
+        "positive_count": 1,
+        "positive_rate": 1.0
+      },
+      "DOWN": {
+        "resolved_count": 13,
+        "positive_count": 13,
+        "positive_rate": 1.0
+      },
+      "LEFT": {
+        "resolved_count": 0,
+        "positive_count": 0,
+        "positive_rate": null
+      },
+      "RIGHT": {
+        "resolved_count": 0,
+        "positive_count": 0,
+        "positive_rate": null
+      }
+    }
+  },
+  "selected_threshold": 0.15,
+  "formal_threshold_may_change": false,
+  "raised_due_to_base_rate": true,
+  "halt": {
+    "code": "D_SIGNAL_NON_DISCRIMINATIVE",
+    "message": "base=1.000000, raised=1.000000, maximum=0.95"
+  }
+}

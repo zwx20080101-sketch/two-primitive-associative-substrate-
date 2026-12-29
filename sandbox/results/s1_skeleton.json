@@ -1,0 +1,89 @@
+{
+  "world_ticks": 200,
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "bus": {
+        "events": 1788,
+        "world_ticks_seeded": 200,
+        "world_ticks_processed": 200,
+        "done_counts": {
+          "Spine": 228,
+          "Retina": 200,
+          "Workspace": 980,
+          "Glia": 380,
+          "Hippocampus": 228
+        },
+        "topic_counts": {
+          "glia.modulation": 380,
+          "hippocampus.context": 200,
+          "hippocampus.danger_signal": 14,
+          "proprio.output": 200,
+          "retina.flash_signal": 14,
+          "retina.output": 200,
+          "spine.activation": 228,
+          "workspace.log": 200,
+          "workspace.modulation_request": 152,
+          "world.tick": 200
+        },
+        "max_queue_backlog": 387,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 190.12,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 3
+        }
+      },
+      "warnings": {
+        "WORKSPACE_FUSED_WARNING": 3
+      },
+      "workspace_log_count": 200,
+      "memory_current_bytes": 815624,
+      "memory_peak_bytes": 967619,
+      "memory_peak_mib": 0.922793
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "bus": {
+        "events": 1790,
+        "world_ticks_seeded": 200,
+        "world_ticks_processed": 200,
+        "done_counts": {
+          "Spine": 228,
+          "Retina": 200,
+          "Workspace": 981,
+          "Glia": 381,
+          "Hippocampus": 228
+        },
+        "topic_counts": {
+          "glia.modulation": 381,
+          "hippocampus.context": 200,
+          "hippocampus.danger_signal": 14,
+          "proprio.output": 200,
+          "retina.flash_signal": 14,
+          "retina.output": 200,
+          "spine.activation": 228,
+          "workspace.log": 200,
+          "workspace.modulation_request": 153,
+          "world.tick": 200
+        },
+        "max_queue_backlog": 388,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 190.62,
+        "warnings": {
+          "WORKSPACE_FUSED_WARNING": 3
+        }
+      },
+      "warnings": {
+        "WORKSPACE_FUSED_WARNING": 3
+      },
+      "workspace_log_count": 200,
+      "memory_current_bytes": 818904,
+      "memory_peak_bytes": 969423,
+      "memory_peak_mib": 0.924514
+    }
+  }
+}

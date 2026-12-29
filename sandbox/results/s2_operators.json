@@ -1,0 +1,172 @@
+{
+  "stage": "S2",
+  "world_ticks": 400,
+  "groups": {
+    "A_predictive": {
+      "operator": "predictive",
+      "bus": {
+        "events": 3734,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Workspace": 1928,
+          "Retina": 400,
+          "Spine": 678,
+          "Hippocampus": 678,
+          "Glia": 728
+        },
+        "topic_counts": {
+          "glia.modulation": 728,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 139,
+          "proprio.output": 400,
+          "retina.flash_signal": 139,
+          "retina.output": 400,
+          "spine.activation": 678,
+          "workspace.log": 400,
+          "workspace.modulation_request": 50,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 850,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 364.12,
+        "warnings": {}
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 5.0,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p99": 5.0,
+          "max": 5.0
+        },
+        "candidate_count_distribution": {
+          "n": 400,
+          "mean": 68.27,
+          "p50": 72.0,
+          "p90": 77.0,
+          "p99": 77.0,
+          "max": 81.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 400
+      },
+      "workspace": {
+        "log_count": 400,
+        "surprise_trigger_rate": 0.125,
+        "situation_counts": {
+          "ROUTINE": 350,
+          "SURPRISED": 50
+        },
+        "situation_histogram": {
+          "ROUTINE": 0.875,
+          "SURPRISED": 0.125
+        },
+        "broadcast_count": 50,
+        "broadcast_focus_entropy": 2.914303,
+        "dt_distribution": {
+          "n": 400,
+          "mean": 0.05005,
+          "p50": 0.05,
+          "p90": 0.05,
+          "p99": 0.05,
+          "max": 0.07
+        },
+        "dt_within_0_2_rate": 1.0,
+        "stale_prediction_count": 0,
+        "warnings": {}
+      },
+      "memory_current_bytes": 2355602,
+      "memory_peak_bytes": 2626721,
+      "memory_peak_mib": 2.505036
+    },
+    "B1_retrieval": {
+      "operator": "retrieval",
+      "bus": {
+        "events": 3792,
+        "world_ticks_seeded": 400,
+        "world_ticks_processed": 400,
+        "done_counts": {
+          "Workspace": 1957,
+          "Retina": 400,
+          "Spine": 678,
+          "Hippocampus": 678,
+          "Glia": 757
+        },
+        "topic_counts": {
+          "glia.modulation": 757,
+          "hippocampus.context": 400,
+          "hippocampus.danger_signal": 139,
+          "proprio.output": 400,
+          "retina.flash_signal": 139,
+          "retina.output": 400,
+          "spine.activation": 678,
+          "workspace.log": 400,
+          "workspace.modulation_request": 79,
+          "world.tick": 400
+        },
+        "max_queue_backlog": 876,
+        "empty_queue_exits": 0,
+        "no_progress_cycles": 0,
+        "fallback_trigger_count": 0,
+        "current_simulation_time": 378.62,
+        "warnings": {
+          "STALE_PREDICTION": 90
+        }
+      },
+      "retina": {
+        "active_count_distribution": {
+          "n": 400,
+          "mean": 5.0,
+          "p50": 5.0,
+          "p90": 5.0,
+          "p99": 5.0,
+          "max": 5.0
+        },
+        "candidate_count_distribution": {
+          "n": 400,
+          "mean": 68.27,
+          "p50": 72.0,
+          "p90": 77.0,
+          "p99": 77.0,
+          "max": 81.0
+        },
+        "zero_ticks": 0,
+        "top5_ticks": 400
+      },
+      "workspace": {
+        "log_count": 400,
+        "surprise_trigger_rate": 0.1975,
+        "situation_counts": {
+          "SURPRISED": 79,
+          "ROUTINE": 321
+        },
+        "situation_histogram": {
+          "SURPRISED": 0.1975,
+          "ROUTINE": 0.8025
+        },
+        "broadcast_count": 79,
+        "broadcast_focus_entropy": 0.956591,
+        "dt_distribution": {
+          "n": 321,
+          "mean": 1.448287,
+          "p50": 0.05,
+          "p90": 4.7,
+          "p99": 18.4,
+          "max": 18.4
+        },
+        "dt_within_0_2_rate": 0.719626,
+        "stale_prediction_count": 90,
+        "warnings": {
+          "STALE_PREDICTION": 90
+        }
+      },
+      "memory_current_bytes": 2369754,
+      "memory_peak_bytes": 2651829,
+      "memory_peak_mib": 2.528981
+    }
+  }
+}
